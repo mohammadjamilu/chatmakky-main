@@ -1,0 +1,47 @@
+# ChatMakky
+
+> ChatMakky is an AI agent platform for business messaging. One AI agent replies to customers instantly on WhatsApp, Facebook, Instagram, Telegram, TikTok and a website chat widget, answers questions, books appointments and can be taken over by a human at any time. Built by CHATMAKKY LTD, a UK company founded in 2025.
+
+## About
+
+- Company: CHATMAKKY LTD (UK), incorporated 15 July 2025
+- Website: https://www.chatmakky.com/
+- App: https://app.chatmakky.com/
+- Support: support@chatmakky.com
+- Markets: Bangladesh (self-serve plans), United Arab Emirates (done-for-you Full Service), worldwide online
+
+## What it does
+
+- One AI agent for WhatsApp (official WhatsApp Business API), Facebook Messenger and comments, Instagram DMs and comments, Telegram, TikTok and website chat
+- Replies in the customer's own language, including English, Bengali, Arabic and Spanish
+- Appointment booking, comment and DM automation, bulk broadcasts on Messenger and WhatsApp, post scheduling for Facebook, Instagram and X
+- Bring your own AI keys (OpenAI, Claude, Gemini and others)
+- MCP server: ChatMakky can be run from Claude, ChatGPT, Grok or Muse with 40+ tools, and the user approves every step. MCP endpoint: https://app.chatmakky.com/mcp
+
+## Pricing (self-serve)
+
+- Basic: $12/month, 1 AI agent, 4 team members, 10 channels, unlimited conversations and contacts, 2-day free trial
+- Advanced: $24/month, 3 AI agents, 10 team members, MCP server included
+- Agency: $68/month, 10 AI agents, 20 team members
+- Prices stay the same on renewal for existing customers
+- Full pricing: https://www.chatmakky.com/pricing/
+
+## Full Service (done-for-you, Dubai and UAE)
+
+- We set up everything: website agent, Facebook and Instagram agent, official WhatsApp API agent, Telegram bot, TikTok agent, dashboard and inbox
+- Price: AED 2,999 setup plus AED 999/month, AI key included with unlimited messages, premium support with 1-hour response
+- Details: https://www.chatmakky.com/full-service/
+- Book a free demo: https://app.chatmakky.com/book/chatmakky-talk
+
+## Key pages
+
+- Home: https://www.chatmakky.com/
+- Pricing: https://www.chatmakky.com/pricing/
+- AI Agent: https://www.chatmakky.com/ai-agent/
+- WhatsApp chatbot for clinics: https://www.chatmakky.com/whatsapp-chatbot-for-clinics/
+- Blog: https://www.chatmakky.com/blog/
+
+## Reviews
+
+- 100% recommend on Facebook, 17 reviews
+- Google Business Profile: ChatMakky, verified
