@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/blog/</loc>
+    <lastmod>2026-12-02T14:20:42.372Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/blog/ai-agent-first-30-days/</loc>
     <lastmod>2026-12-02T14:20:42.328Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -38,11 +43,6 @@
   <url>
     <loc>https://www.chatmakky.com/blog/how-to-create-whatsapp-chatbot/</loc>
     <lastmod>2026-12-02T14:18:31.947Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/blog/</loc>
-    <lastmod>2026-12-02T14:16:32.777Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
