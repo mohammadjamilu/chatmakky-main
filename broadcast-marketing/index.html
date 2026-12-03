@@ -538,7 +538,7 @@ header .nav-dd-link.cur .nav-dd-code{color:#FECA3C}
           }
         });
 
-        menu.querySelectorAll('.mm-btn').forEach(function (btn) {
+        menu.querySelectorAll('a.mm-btn').forEach(function (btn) {
           btn.addEventListener('click', function () {
             setOpen(false);
           });
@@ -987,7 +987,7 @@ body.theme-light .annual b{color:#B97E00!important}
                 </div>
                 <div>
                   <div class="partner-name">Chatbot Agency BD</div>
-                  <div class="partner-sub">Official partner in Bangladesh</div>
+                  <div class="partner-sub">Official partner in BD</div>
                 </div>
               </div>
               <div class="partner-socials">
@@ -1246,6 +1246,6 @@ els.forEach(function(el){el.classList.add('rv');var s=[].indexOf.call(el.parentN
 }catch(e){}})();
 </script>
 <script>
-document.addEventListener('click',function(e){var t=(e.target&&e.target.closest)?e.target.closest('.mm-fs-toggle'):null;if(!t){return;}var s=t.nextElementSibling;if(s&&s.classList.contains('mm-sub')){s.style.display=(s.style.display==='block')?'none':'block';}});
+document.addEventListener('click',function(e){var t=(e.target&&e.target.closest)?e.target.closest('.mm-fs-toggle'):null;if(!t){return;}e.preventDefault();var s=t.nextElementSibling;if(s&&s.classList.contains('mm-sub')){s.style.display=(s.style.display==='block')?'none':'block';}});
 </script>
 </body></html>
