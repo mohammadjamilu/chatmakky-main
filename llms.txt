@@ -45,7 +45,7 @@
 
 - Bring your own AI keys (OpenAI, Claude, Gemini and others)
 
-- MCP server: everything in ChatMakky can be done just by asking Claude, ChatGPT, Grok or Muse. No need to open the dashboard and do it manually. 40+ tools, and the user approves every step. MCP endpoint: https://app.chatmakky.com/mcp
+- MCP server: everything in ChatMakky can be done just by asking Claude, ChatGPT, Grok or Muse. No need to open the dashboard and do it manually. 100 tools, and the user approves every step. MCP endpoint: https://app.chatmakky.com/mcp
 
 
 ## Pricing (self-serve)
