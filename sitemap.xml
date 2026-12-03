@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/chatmakky-vs-manychat/</loc>
+    <lastmod>2026-12-03T15:22:31.151Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/blog/</loc>
     <lastmod>2026-12-03T15:15:34.349Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -8,11 +13,6 @@
   <url>
     <loc>https://www.chatmakky.com/chatmakky-vs-wati/</loc>
     <lastmod>2026-12-03T15:15:19.049Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/chatmakky-vs-manychat/</loc>
-    <lastmod>2026-12-03T15:15:02.743Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
