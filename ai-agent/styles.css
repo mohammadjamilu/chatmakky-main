@@ -2327,7 +2327,7 @@ header .nav-item{padding:10px 8px}
       letter-spacing:0.08em;
       text-transform:uppercase;
     }
-    #login .foot-col ul{
+    #login .foot-col ul{list-style:none;
       gap:8px;
       display:flex;
       flex-direction:column;
