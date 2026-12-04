@@ -255,7 +255,7 @@ header .nav{gap:20px}
 
     #login .foot-col{min-width:0; text-align:left;}
     #login .foot-col h5{margin-bottom:10px; color:var(--muted-2); font-size:0.74rem; letter-spacing:0.08em; text-transform:uppercase;}
-    #login .foot-col ul{gap:8px; display:flex; flex-direction:column;}
+    #login .foot-col ul{list-style:none;gap:8px; display:flex; flex-direction:column;}
     #login .foot-col ul li a{display:inline-flex; align-items:center; gap:8px; color:var(--muted);}
 
     #login .partner-card{
