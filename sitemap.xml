@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/broadcast-marketing/</loc>
+    <lastmod>2026-12-04T08:56:35.498Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/ai-agent/</loc>
     <lastmod>2026-12-04T08:56:20.270Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -28,11 +33,6 @@
   <url>
     <loc>https://www.chatmakky.com/appointment-slot-booking/</loc>
     <lastmod>2026-12-04T08:48:26.249Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/broadcast-marketing/</loc>
-    <lastmod>2026-12-04T08:48:11.212Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
