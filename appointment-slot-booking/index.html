@@ -681,6 +681,9 @@ body.theme-light #email-marketing .em-badge{background:linear-gradient(135deg,#2
 body.theme-light .bk-g button.sel{background:#FECA3C!important;color:#171738!important}
 
 body.theme-light::before,body.theme-light body::before{display:none!important}
+
+/* dark mode: keep light accents readable (the navy accent vars are for day mode) */
+body:not(.theme-light){--primary-light:#9D97FF!important;--secondary-light:#C77DFF!important}
 </style>
 </header>
 <div id="mobile-menu" class="mobile-menu-overlay" aria-hidden="true">
