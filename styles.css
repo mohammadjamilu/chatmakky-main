@@ -1783,3 +1783,15 @@ body.theme-light .cm-sub{background:#FFFFFF!important}
         margin-top:18px !important;
       }
     }
+  
+/* ===== Footer in day mode: light text on the dark card ===== */
+body.theme-light #login .footer-card{color:#F1EFFF;border-color:rgba(157,153,255,.16)}
+body.theme-light #login a.logo{color:#FFFFFF!important}
+body.theme-light #login .foot-brand p{color:#C9C6EC}
+body.theme-light #login .foot-brand .address{color:#A6A2D6}
+body.theme-light #login .foot-col h5{color:#A6A2D6}
+body.theme-light #login .foot-col ul li a{color:#C9C6EC}
+body.theme-light #login .partner-name{color:#FFFFFF}
+body.theme-light #login .partner-sub{color:#A6A2D6}
+body.theme-light #login .partner-badge{color:#FECA3C!important;background:rgba(254,202,60,.14)!important;border-color:rgba(254,202,60,.35)!important}
+body.theme-light #login .foot-bottom{color:#A6A2D6}
