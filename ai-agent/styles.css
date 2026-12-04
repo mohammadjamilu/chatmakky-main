@@ -1306,6 +1306,9 @@ header .nav-item{padding:10px 8px}
 @media(max-width:640px){.uc-tab{padding:11px 16px;font-size:.88rem}.uc-box{padding:16px}}
 @media (prefers-reduced-motion:reduce){.uc-panel *{animation:none!important}.uc-js .uc-panel:not(.play) .uc-msg,.uc-js .uc-panel:not(.play) .uc-tagpop,.uc-js .uc-panel:not(.play) .uc-ff,.uc-js .uc-panel:not(.play) .uc-st,.uc-js .uc-panel:not(.play) .uc-kc,.uc-js .uc-panel:not(.play) .uc-imp span,.uc-js .uc-panel:not(.play) .uc-newrow td,.uc-js .uc-panel:not(.play) .uc-ln{opacity:1}}
 
+/* ===== Day mode: no violet edge orbs ===== */
+body.theme-light #business-tabs .uc-orb{display:none!important}
+
 /* Product bento — scoped to leave the Service panel unchanged. */
 #business-tabs [data-panel="product"]{
   --product-glass:rgba(21,18,54,.88);
@@ -2226,6 +2229,9 @@ header .nav-item{padding:10px 8px}
 /* ===== CTA eyebrow day mode: gold on the dark card ===== */
 body.theme-light #get-started .cta-eyebrow{color:#FECA3C!important;background:rgba(254,202,60,.14)!important;border-color:rgba(254,202,60,.35)!important}
 
+/* ===== CTA eyebrow day mode: solid gold pill ===== */
+body.theme-light #get-started .cta-eyebrow{background:#FECA3C!important;color:#171738!important;border-color:transparent!important}
+
 #login .footer-card{
       position:relative;
       overflow:hidden;
@@ -2599,6 +2605,8 @@ body.theme-light #login .partner-name{color:#FFFFFF}
 body.theme-light #login .partner-sub{color:#A6A2D6}
 body.theme-light #login .partner-badge{color:#FECA3C!important;background:rgba(254,202,60,.14)!important;border-color:rgba(254,202,60,.35)!important}
 body.theme-light #login .foot-bottom{color:#A6A2D6}
+
+body.theme-light #login a.logo span{color:#FFFFFF!important}
 
 #fr-rail{position:absolute;width:28px;pointer-events:none;z-index:2;opacity:0;transition:opacity .4s}
 #fr-rail.ready{opacity:1}
