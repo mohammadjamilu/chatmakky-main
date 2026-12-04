@@ -601,3 +601,7 @@ body.theme-light #login .partner-name{color:#171738}
 body.theme-light #login .partner-sub{color:#6D6A92}
 body.theme-light #login .partner-badge{color:#8A6100!important;background:rgba(254,202,60,.22)!important;border-color:rgba(185,126,0,.35)!important}
 body.theme-light #login .foot-bottom{color:#6D6A92;border-top-color:rgba(23,23,56,.08)}
+
+/* Footer partner bits in dark mode: bright and readable */
+body:not(.theme-light) #login .partner-badge{color:#FECA3C!important;background:rgba(254,202,60,.14)!important;border-color:rgba(254,202,60,.40)!important}
+body:not(.theme-light) #login .partner-ic{background:rgba(157,151,255,.16)!important;border:1px solid rgba(157,151,255,.40)!important;color:#B9B4FF!important}
