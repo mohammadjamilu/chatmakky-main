@@ -1087,12 +1087,13 @@ body.theme-light #email-marketing .em-chip{background:rgba(254,202,60,.22)!impor
 /* stat cards: warm border instead of lavender */
 .stat-card{border-color:rgba(254,202,60,0.16)!important}
 body.theme-light .stat-card{border-color:rgba(23,23,56,0.12)!important}
-</style>
-<style id="cm-yellow-dayfix">
-/* ===== Day-mode fix for Navy + Yellow: flat warm background, gold accents, dark dashboard mock ===== */
-body.theme-light .cm-sub{background:#FBF9F3!important}
+
+/* ===== Day mode: full white background, navy text, gold accents, readable mocks ===== */
+body.theme-light{--bg:#FFFFFF!important;--bg-alt:#FFFFFF!important;--surface-2:#F7F7FA!important;--muted-2:#55517A!important}
+body.theme-light .cm-sub{background:#FFFFFF!important}
 body.theme-light .cm-sub .cm-pill{background:rgba(254,202,60,.20)!important;border-color:rgba(185,126,0,.40)!important;color:#8A6100!important}
-body.theme-light .cm-sub .cm-cta-ghost{border-color:rgba(185,126,0,.45)!important}
+body.theme-light .cm-sub .cm-cta-ghost{border-color:rgba(185,126,0,.45)!important;color:#171738!important}
+body.theme-light .cm-sub.cm-prem .cm-cta{color:#171738!important}
 body.theme-light .cm-sub.cm-prem .cm-stat-number{background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;-webkit-text-fill-color:#B97E00!important;color:#B97E00!important;filter:none!important}
 .cm-sub.cm-prem .cm-money{background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;-webkit-text-fill-color:#FECA3C!important;color:#FECA3C!important}
 body.theme-light .cm-sub.cm-prem .cm-money{-webkit-text-fill-color:#B97E00!important;color:#B97E00!important}
@@ -1100,6 +1101,16 @@ body.theme-light .cm-sub.cm-prem .cm-stats-bar{box-shadow:0 28px 70px rgba(23,23
 body.theme-light .cm-sub.cm-prem .cm-stats-bar::before{background:linear-gradient(90deg,transparent,rgba(185,126,0,.55),transparent)!important}
 body.theme-light .dashboard-window{background:#12122E!important}
 body.theme-light .cm-dash h3 span{background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;-webkit-text-fill-color:#B97E00!important;color:#B97E00!important}
+body.theme-light .btn-solid,body.theme-light .mm-btn-solid{color:#171738!important}
+body.theme-light .ca-send,body.theme-light .v-btn,body.theme-light .ca-mini.pub{color:#171738!important}
+body.theme-light .eyebrow{background:rgba(254,202,60,.18)!important;border-color:rgba(185,126,0,.35)!important;color:#8A6100!important}
+body.theme-light .nx .head .eyebrow{color:#8A6100!important}
+body.theme-light .fc-pl{color:#FECA3C!important}
+body.theme-light .partner-badge{color:#8A6100!important;background:rgba(254,202,60,.18)!important;border-color:rgba(185,126,0,.35)!important}
+body.theme-light .check-list .tick{color:#8A6100!important}
+body.theme-light #email-marketing .em-chip{background:linear-gradient(180deg,#23235C,#171738)!important;border-color:rgba(23,23,56,.25)!important;color:#fff!important}
+body.theme-light #email-marketing .em-badge{background:linear-gradient(135deg,#23235C,#171738)!important;box-shadow:0 18px 44px rgba(23,23,56,.30)!important}
+body.theme-light .bk-g button.sel{background:#FECA3C!important;color:#171738!important}
 </style>
 </header>
 <div id="mobile-menu" class="mobile-menu-overlay" aria-hidden="true">
