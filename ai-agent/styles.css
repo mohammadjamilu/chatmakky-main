@@ -2608,6 +2608,20 @@ body.theme-light #login .foot-bottom{color:#A6A2D6}
 
 body.theme-light #login a.logo span{color:#FFFFFF!important}
 
+/* ===== Footer in day mode: white card, dark text ===== */
+body.theme-light #login .footer-card{background:#FFFFFF!important;border-color:rgba(23,23,56,.10)!important;box-shadow:0 10px 30px rgba(23,23,56,.06)!important;color:#171738}
+body.theme-light #login .footer-card::before,body.theme-light #login .footer-card::after{display:none}
+body.theme-light #login a.logo span{color:#171738!important}
+body.theme-light #login .foot-brand p{color:#4F4B78}
+body.theme-light #login .foot-brand .address{color:#6D6A92}
+body.theme-light #login .foot-col h5{color:#6D6A92}
+body.theme-light #login .foot-col ul li a{color:#4F4B78}
+body.theme-light #login .partner-card{background:#FFFFFF!important;border-color:rgba(23,23,56,.10)!important;box-shadow:none!important}
+body.theme-light #login .partner-name{color:#171738}
+body.theme-light #login .partner-sub{color:#6D6A92}
+body.theme-light #login .partner-badge{color:#8A6100!important;background:rgba(254,202,60,.22)!important;border-color:rgba(185,126,0,.35)!important}
+body.theme-light #login .foot-bottom{color:#6D6A92;border-top-color:rgba(23,23,56,.08)}
+
 #fr-rail{position:absolute;width:28px;pointer-events:none;z-index:2;opacity:0;transition:opacity .4s}
 #fr-rail.ready{opacity:1}
 #fr-rail svg{position:absolute;left:0;top:0;overflow:visible}
