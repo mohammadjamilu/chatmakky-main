@@ -1127,6 +1127,9 @@ body.theme-light::before{background:#FFFFFF!important}
 body.theme-light .cm-sub.cm-prem::before,body.theme-light .cm-sub.cm-prem::after{display:none!important}
 body.theme-light .cm-sub.cm-prem .cm-cta-card .cm-money{background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;-webkit-text-fill-color:#B97E00!important;color:#B97E00!important}
 
+
+/* dark mode: keep light accents readable (the navy accent vars are for day mode) */
+body:not(.theme-light){--primary-light:#9D97FF!important;--secondary-light:#C77DFF!important}
 </style>
 </header>
 <div id="mobile-menu" class="mobile-menu-overlay" aria-hidden="true">
