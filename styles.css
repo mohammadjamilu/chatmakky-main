@@ -1202,6 +1202,8 @@ header .nav-item{padding:10px 8px}
     .cm-btns .cm-cta{width:100%;text-align:center}
   }
 
+body.theme-light .cm-sub{background:#FFFFFF!important}
+
 .cm-strip{
     background:#0a0a1f;
     border-top:1px solid rgba(157,153,255,.14);
