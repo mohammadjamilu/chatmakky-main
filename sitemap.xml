@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/</loc>
+    <lastmod>2026-12-04T05:34:50.628Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/home-white/</loc>
     <lastmod>2026-12-04T05:29:41.482Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -313,11 +318,6 @@
   <url>
     <loc>https://www.chatmakky.com/pricing/</loc>
     <lastmod>2026-12-03T17:55:07.649Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/</loc>
-    <lastmod>2026-12-03T17:54:54.665Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
