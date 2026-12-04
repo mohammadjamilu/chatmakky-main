@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/blog/ai-agent-first-30-days/</loc>
+    <lastmod>2026-12-04T04:07:58.069Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/blog/keep-whatsapp-number-official-api/</loc>
     <lastmod>2026-12-04T04:07:43.751Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -258,11 +263,6 @@
   <url>
     <loc>https://www.chatmakky.com/blog/connect-chatgpt-claude-to-whatsapp/</loc>
     <lastmod>2026-12-02T14:29:51.350Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/blog/ai-agent-first-30-days/</loc>
-    <lastmod>2026-12-02T14:20:42.328Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
