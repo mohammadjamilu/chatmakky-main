@@ -1010,6 +1010,84 @@ body.theme-light .cm-mcp-a{background:rgba(23,24,47,.05)}
 @media (max-width:820px){.cm-mcp-logos{grid-template-columns:1fr 1fr}.cm-mcp-ticks span{display:inline-block;margin:4px 8px}}
 @media (max-width:520px){.cm-mcp-tool span:not(.ok){display:none}.cm-mcp-u{max-width:94%}.cm-mcp-a{max-width:96%}}
 </style>
+
+<style id="cm-yellow">
+/* ===== ChatMakky Navy + Yellow colour preview: overrides only, no layout/copy changes ===== */
+:root{
+  --primary:#23235C!important;
+  --primary-light:#3A3A75!important;
+  --secondary:#1B1B4C!important;
+  --secondary-light:#2B2D6E!important;
+  --line:rgba(254,202,60,0.14)!important;
+  --line-strong:rgba(254,202,60,0.30)!important;
+}
+body.theme-light{
+  --bg:#FBF9F3!important;
+  --bg-alt:#F5F0E2!important;
+  --surface-2:#FAF5E9!important;
+  --line:rgba(23,23,56,0.12)!important;
+  --line-strong:rgba(23,23,56,0.22)!important;
+  --primary:#171738!important;
+  --primary-light:#23235C!important;
+  --secondary:#171738!important;
+  --secondary-light:#2B2D6E!important;
+}
+/* page glow wash -> flat background, both modes */
+body::before{background:var(--bg)!important}
+/* primary buttons: solid yellow, navy text */
+.btn-solid,.mm-btn-solid{background:#FECA3C!important;color:#171738!important;box-shadow:0 8px 22px rgba(254,202,60,0.28)!important}
+.btn-solid:hover,.mm-btn-solid:hover{background:#FFD65C!important;box-shadow:0 10px 28px rgba(254,202,60,0.38)!important}
+body.theme-light .btn-solid,body.theme-light .mm-btn-solid{color:#171738!important}
+.pc.ft .btn-solid{color:#171738!important}
+.btn-ghost:hover{background:rgba(254,202,60,0.10)!important;border-color:#FECA3C!important}
+body.theme-light .btn-ghost:hover{border-color:#B97E00!important;background:rgba(254,202,60,0.16)!important}
+/* gradient bands and cards -> solid navy */
+.cta-band{background:#12122E!important}
+.dashboard-window{background:var(--surface)!important}
+.dashboard-window::before{background:none!important}
+.fc,.footer-card,.cm-prem .cm-cta-card{background:#12122E!important}
+.cm-prem .cm-cta-card::before,.cm-prem .cm-cta-card::after{background:none!important}
+.cm-sub.cm-prem::before,.cm-sub.cm-prem::after{background:none!important}
+body.theme-light .fc,body.theme-light .footer-card,body.theme-light .cm-cta-card,body.theme-light .cm-prem .cm-cta-card{background:#12122E!important}
+/* featured pricing card: drop the purple wash */
+.pc.ft{background:var(--surface)!important;border-color:#FECA3C!important;box-shadow:0 20px 50px rgba(23,23,56,0.25)!important}
+body.theme-light .pc.ft{background:#FFFFFF!important;border-color:#B97E00!important}
+/* gradient text -> solid yellow (gold in day mode) */
+.cm-prem .cm-stat-number{background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;-webkit-text-fill-color:#FECA3C!important;color:#FECA3C!important;filter:none!important}
+body.theme-light .cm-prem .cm-stat-number{background:none!important;-webkit-text-fill-color:#B97E00!important;color:#B97E00!important;filter:none!important}
+.nx h2 span,.nx .head h2 span,.fc h2 em{background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;-webkit-text-fill-color:#FECA3C!important;color:#FECA3C!important}
+body.theme-light .nx h2 span,body.theme-light .nx .head h2 span,body.theme-light .fc h2 em{-webkit-text-fill-color:#B97E00!important;color:#B97E00!important}
+/* pills, chips, tabs, step numbers: yellow active states */
+.cm-pill{background:rgba(254,202,60,.12)!important;border-color:rgba(254,202,60,.45)!important;color:#FECA3C!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+body.theme-light .cm-pill{background:rgba(254,202,60,.20)!important;border-color:rgba(185,126,0,.4)!important;color:#8A6100!important}
+.dash-pill.active,.dx-chip.on,.v-tab.active{background:#FECA3C!important;color:#171738!important;border-color:transparent!important}
+.step-num{background:#FECA3C!important;color:#171738!important;box-shadow:0 8px 20px rgba(254,202,60,0.25)!important}
+.dx-prog i{background:#FECA3C!important}
+.cm-money{color:#FECA3C!important}
+body.theme-light .cm-money{color:#B97E00!important}
+/* small send / publish / video buttons */
+.ca-send,.ca-mini.pub,.cm-cta,.cm-mcp-in .send,.v-btn{background:#FECA3C!important;color:#171738!important;border-color:transparent!important}
+body.theme-light .ca-send,body.theme-light .ca-mini.pub,body.theme-light .cm-cta,body.theme-light .v-btn{color:#171738!important}
+.cm-cta::after{background:none!important}
+/* avatars and chat bubbles in the product mocks */
+.chat-av,.agent-av,.c-av,.conv .av{background:#23235C!important;color:#FECA3C!important}
+.bubble.agent,.msg.ai{background:var(--surface-2)!important}
+/* icon tiles: navy tile, yellow icon */
+.case .ic,.cm-prem .cm-stat-ic{background:rgba(254,202,60,.14)!important;color:#FECA3C!important}
+body.theme-light .case .ic,body.theme-light .cm-prem .cm-stat-ic{background:rgba(254,202,60,.25)!important;color:#B97E00!important}
+.channel-website,.channel-email{background:rgba(254,202,60,.14)!important;color:#FECA3C!important}
+.channel-item .connector{background:var(--line-strong)!important}
+.cm-mcp-u{background:var(--surface-2)!important}
+/* dashboard trend chart: yellow fill and line */
+.trend-svg path:first-of-type{fill:rgba(254,202,60,.25)!important}
+.trend-svg path:last-of-type{stroke:#FECA3C!important}
+/* email marketing chips */
+#email-marketing .em-chip{background:rgba(254,202,60,.14)!important;color:#FECA3C!important;border-color:rgba(254,202,60,.35)!important}
+body.theme-light #email-marketing .em-chip{background:rgba(254,202,60,.22)!important;color:#8A6100!important;border-color:rgba(185,126,0,.35)!important}
+/* stat cards: warm border instead of lavender */
+.stat-card{border-color:rgba(254,202,60,0.16)!important}
+body.theme-light .stat-card{border-color:rgba(23,23,56,0.12)!important}
+</style>
 </header>
 <div id="mobile-menu" class="mobile-menu-overlay" aria-hidden="true">
   <button class="mm-close" aria-label="Close menu">✕</button>
