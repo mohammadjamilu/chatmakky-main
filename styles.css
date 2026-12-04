@@ -1215,7 +1215,7 @@ body.theme-light .cm-sub{background:#FFFFFF!important}
 @media (max-width:920px){
   .cm-hero2 #cm-sub-title{font-size:clamp(28px,9.2vw,42px)}
   .cm-hero2 .cm-hero-note{flex-wrap:wrap}
-  .cm-hero2 .cm-hero-right{display:none}
+  .cm-hero2 .cm-hero-grid .cm-hero-right{display:none!important}
 }
 .cm-hero2 .cm-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
 .cm-hero2 .cm-lead{margin-left:0;margin-right:0;max-width:540px}
