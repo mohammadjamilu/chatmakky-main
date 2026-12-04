@@ -1076,7 +1076,10 @@ body{background:#FFFFFF!important}
 .cm-prem .cm-stat-ic{background:rgba(254,202,60,.14)!important;color:#FECA3C!important}
 .channel-website,.channel-email{background:rgba(254,202,60,.20)!important;color:#B97E00!important}
 .channel-item .connector{background:var(--line-strong)!important}
-.cm-mcp-u{background:var(--surface-2)!important}
+/* MCP chat mock: user bubble is a navy bubble with white text (was a purple gradient) */
+.cm-mcp-u{background:#1B1B4C!important;color:#FFFFFF!important}
+/* website channel tile: its inline purple gradient becomes solid navy */
+a[aria-label="Website"]{background:#1B1B4C!important}
 /* dashboard trend chart: gold line on white */
 .trend-svg path:first-of-type{fill:rgba(254,202,60,.28)!important}
 .trend-svg path:last-of-type{stroke:#B97E00!important}
