@@ -2626,6 +2626,10 @@ body.theme-light #login .foot-bottom{color:#6D6A92;border-top-color:rgba(23,23,5
 body:not(.theme-light) #login .partner-badge{color:#FECA3C!important;background:rgba(254,202,60,.14)!important;border-color:rgba(254,202,60,.40)!important}
 body:not(.theme-light) #login .partner-ic{background:rgba(157,151,255,.16)!important;border:1px solid rgba(157,151,255,.40)!important;color:#B9B4FF!important}
 
+/* Footer partner chip in dark mode: visibly lighter chip, bright icon */
+body:not(.theme-light) #login .partner-ic{background:rgba(157,151,255,.32)!important;border-color:rgba(157,151,255,.55)!important}
+body:not(.theme-light) #login .partner-ic i{color:#E9E6FF!important}
+
 #fr-rail{position:absolute;width:28px;pointer-events:none;z-index:2;opacity:0;transition:opacity .4s}
 #fr-rail.ready{opacity:1}
 #fr-rail svg{position:absolute;left:0;top:0;overflow:visible}
