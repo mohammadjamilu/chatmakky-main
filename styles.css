@@ -1228,7 +1228,7 @@ body.theme-light .cm-sub{background:#FFFFFF!important}
 .cm-hero2 .cm-review-name{margin-top:10px;font-size:14.5px;color:rgba(235,236,255,.62)}
 .cm-hero2 .cm-trust{margin-top:54px}
 .cm-hero2 .cm-trust-label{font-size:12.5px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:rgba(235,236,255,.55)}
-.cm-hero2 .cm-trust-row{margin-top:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cm-hero2 .cm-trust-row{margin-top:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .cm-hero2 .cm-trust-chip{display:flex;gap:13px;align-items:flex-start;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:17px 20px}
 .cm-hero2 .cm-trust-chip i{color:#FECA3C;font-size:19px;margin-top:2px}
 .cm-hero2 .cm-trust-chip strong{display:block;font-size:15.5px;color:#fff;line-height:1.35}
