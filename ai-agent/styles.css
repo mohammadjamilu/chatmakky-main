@@ -2222,6 +2222,9 @@ header .nav-item{padding:10px 8px}
         animation:none;
       }
     }
+  
+/* ===== CTA eyebrow day mode: gold on the dark card ===== */
+body.theme-light #get-started .cta-eyebrow{color:#FECA3C!important;background:rgba(254,202,60,.14)!important;border-color:rgba(254,202,60,.35)!important}
 
 #login .footer-card{
       position:relative;
