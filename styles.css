@@ -1206,7 +1206,7 @@ body.theme-light .cm-sub{background:#FFFFFF!important}
 
 .cm-hero2{text-align:left;max-width:1180px}
 .cm-hero2 .cm-tick{color:#1D9BF0;font-size:21px;margin-top:1px}
-.cm-hero2 .cm-trust{margin-top:30px}
+.cm-hero2 .cm-trust{margin-top:26px}
 .cm-hero2 .cm-h1-line{white-space:nowrap}
 .cm-hero2 #cm-sub-title{font-size:clamp(30px,4.4vw,58px);line-height:1.12}
 .cm-hero2 .cm-lead{margin-bottom:0}
@@ -1215,8 +1215,9 @@ body.theme-light .cm-sub{background:#FFFFFF!important}
 @media (max-width:920px){
   .cm-hero2 #cm-sub-title{font-size:clamp(28px,9.2vw,42px)}
   .cm-hero2 .cm-hero-note{flex-wrap:wrap}
+  .cm-hero2 .cm-hero-right{display:none}
 }
-.cm-hero2 .cm-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.cm-hero2 .cm-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
 .cm-hero2 .cm-lead{margin-left:0;margin-right:0;max-width:540px}
 .cm-hero2 .cm-hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
 .cm-hero2 .cm-hero-note{margin-top:18px;display:flex;gap:20px;flex-wrap:wrap;font-size:14.5px;color:rgba(235,236,255,.75)}
@@ -1228,8 +1229,8 @@ body.theme-light .cm-sub{background:#FFFFFF!important}
 .cm-hero2 .cm-review-name{margin-top:10px;font-size:14.5px;color:rgba(235,236,255,.62)}
 .cm-hero2 .cm-trust{margin-top:54px}
 .cm-hero2 .cm-trust-label{font-size:12.5px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:rgba(235,236,255,.55)}
-.cm-hero2 .cm-trust-row{margin-top:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.cm-hero2 .cm-trust-chip{display:flex;gap:13px;align-items:flex-start;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:17px 20px}
+.cm-hero2 .cm-trust-row{margin-top:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cm-hero2 .cm-trust-chip{display:flex;gap:13px;align-items:flex-start;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:14px 18px}
 .cm-hero2 .cm-trust-chip i{color:#FECA3C;font-size:19px;margin-top:2px}
 .cm-hero2 .cm-trust-chip strong{display:block;font-size:15.5px;color:#fff;line-height:1.35}
 .cm-hero2 .cm-trust-chip span{display:block;margin-top:3px;font-size:13.5px;line-height:1.45;color:rgba(235,236,255,.68)}
