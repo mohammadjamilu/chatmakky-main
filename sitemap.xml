@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/blog/connect-grok-to-whatsapp/</loc>
+    <lastmod>2026-12-04T04:09:27.357Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/blog/things-to-ask-ai-assistant/</loc>
     <lastmod>2026-12-04T04:09:14.549Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -228,11 +233,6 @@
   <url>
     <loc>https://www.chatmakky.com/chatmakky-vs-manychat/</loc>
     <lastmod>2026-12-03T15:29:32.591Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/blog/connect-grok-to-whatsapp/</loc>
-    <lastmod>2026-12-03T05:39:28.508Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
