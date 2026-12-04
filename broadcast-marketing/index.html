@@ -715,6 +715,9 @@ body.theme-light #email-marketing .em-txt strong{color:#FFFFFF!important}
 body.theme-light #email-marketing .em-txt small{color:rgba(222,220,255,.85)!important}
 
 body.theme-light::before,body.theme-light body::before{display:none!important}
+
+/* dark mode: keep light accents readable (the navy accent vars are for day mode) */
+body:not(.theme-light){--primary-light:#9D97FF!important;--secondary-light:#C77DFF!important}
 </style>
 </header>
 <div id="mobile-menu" class="mobile-menu-overlay" aria-hidden="true">
@@ -1285,7 +1288,7 @@ main#top > section:first-child, section.hero{padding-top:40px !important;}
 .hub .acc-o:hover::after{transform:translateX(4px)}
 .hub-toast{position:absolute;left:50%;bottom:12px;translate:-50% 12px;opacity:0;pointer-events:none;background:#17182f;color:#fff;font-size:.84rem;font-weight:500;padding:9px 16px;border-radius:100px;box-shadow:0 10px 26px rgba(23,24,47,.3);transition:opacity .25s,translate .25s;z-index:5;white-space:nowrap}
 .hub-toast.show{opacity:1;translate:-50% 0}
-#hl-bar{position:fixed;top:0;left:0;right:0;height:3px;z-index:300;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#4640E0,#9D4EDD,#C77DFF);pointer-events:none}
+
 html.hl-rv .rv:not(.in){opacity:0}
 html.hl-rv .rv.in{animation:hlRv .65s cubic-bezier(.2,.7,.2,1) var(--d,0ms) backwards}
 tbody tr{transition:background .2s}
@@ -1341,9 +1344,7 @@ var a=accs[idx++];closeAll();a.querySelector('.acc-h').click();timer=setTimeout(
 };
 if(auto)timer=setTimeout(step,1800);
 }}
-var bar=document.createElement('div');bar.id='hl-bar';document.body.appendChild(bar);
-var prog=function(){var h=de.scrollHeight-de.clientHeight;bar.style.transform='scaleX('+(h>0?Math.min(1,(window.pageYOffset||de.scrollTop)/h):0)+')';};
-window.addEventListener('scroll',prog,{passive:true});prog();
+
 if('IntersectionObserver' in window&&!rm){
 var els=[].slice.call(document.querySelectorAll('.section .head,.section .tbl,.section .grid>.card,.section .goal>.card,.section .flow>div,.section .rules>.rule,.section .steps>.step,.cta-band'));
 de.classList.add('hl-rv');
