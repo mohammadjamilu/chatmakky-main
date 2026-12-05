@@ -1245,18 +1245,15 @@ body.theme-light .cm-sub.cm-prem .cm-cta{box-shadow:0 12px 28px rgba(23,23,56,.1
   <div class="cm-hero-grid">
     <div class="cm-hero-left">
       <h1 id="cm-sub-title" class="cm-rv d1"><span class="cm-h1-line">One subscription.</span><br><span class="cm-grad cm-h1-line">Zero extra bills.</span></h1>
-      
-<div class="cm-lead cm-rv d1 cm-rotator" id="cm-rotator">
-<span class="cm-rot-item is-active">One AI agent replies to every customer in seconds,<br>on WhatsApp, Instagram, Facebook, TikTok and your website.</span>
-<span class="cm-rot-item">Customers book appointments right inside the chat.<br>Your calendar fills itself. Reminders go out on their own.</span>
-<span class="cm-rot-item">Send one broadcast to thousands of customers at once.<br>Offers, updates and flash sales, delivered in minutes.</span>
-<span class="cm-rot-item">A full website for your business, built by AI.<br>Ready in about a minute. Bookings come straight from it.</span>
-<span class="cm-rot-item">Make pictures and videos with one click.<br>Post them to every channel from the same dashboard.</span>
-<span class="cm-rot-item">Run your shop from the same place you chat.<br>Orders, payments and customers, all in one dashboard.</span>
+      <div class="cm-lead cm-rv d1 cm-rotator" id="cm-rotator" style="display:grid">
+<span class="cm-rot-item is-active" style="grid-area:1/1;opacity:1;transform:none;transition:opacity .6s ease,transform .6s ease;pointer-events:auto">One AI agent replies to every customer in seconds,<br>on WhatsApp, Instagram, Facebook, TikTok and your website.</span>
+<span class="cm-rot-item" style="grid-area:1/1;opacity:0;transform:translateY(8px);transition:opacity .6s ease,transform .6s ease;pointer-events:none">Customers book appointments right inside the chat.<br>Your calendar fills itself. Reminders go out on their own.</span>
+<span class="cm-rot-item" style="grid-area:1/1;opacity:0;transform:translateY(8px);transition:opacity .6s ease,transform .6s ease;pointer-events:none">Send one broadcast to thousands of customers at once.<br>Offers, updates and flash sales, delivered in minutes.</span>
+<span class="cm-rot-item" style="grid-area:1/1;opacity:0;transform:translateY(8px);transition:opacity .6s ease,transform .6s ease;pointer-events:none">A full website for your business, built by AI.<br>Ready in about a minute. Bookings come straight from it.</span>
+<span class="cm-rot-item" style="grid-area:1/1;opacity:0;transform:translateY(8px);transition:opacity .6s ease,transform .6s ease;pointer-events:none">Make pictures and videos with one click.<br>Post them to every channel from the same dashboard.</span>
+<span class="cm-rot-item" style="grid-area:1/1;opacity:0;transform:translateY(8px);transition:opacity .6s ease,transform .6s ease;pointer-events:none">Run your shop from the same place you chat.<br>Orders, payments and customers, all in one dashboard.</span>
 </div>
-<script>
-(function(){var box=document.getElementById('cm-rotator');if(!box)return;var items=box.querySelectorAll('.cm-rot-item');if(items.length<2)return;if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var i=0;setInterval(function(){items[i].classList.remove('is-active');i=(i+1)%items.length;items[i].classList.add('is-active');},4000);})();
-</script>
+
       <div class="cm-hero-btns cm-rv d2">
         <a class="cm-cta" href="https://app.chatmakky.com/subscriber/auth">Start free now <i class="fa-solid fa-arrow-right"></i></a>
         <a class="cm-cta cm-cta-ghost" href="https://www.chatmakky.com/pricing/">See pricing</a>
@@ -2518,5 +2515,8 @@ html,body{overflow-x:clip;}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "ChatMakky", "url": "https://www.chatmakky.com/", "logo": "https://paymegpt.com/api/landing-pages/images/landing-page-images%2F0%2F1786284317291_IMG_8969.PNG", "description": "AI agents for WhatsApp, Instagram, Facebook, TikTok and website chat.", "address": {"@type": "PostalAddress", "streetAddress": "Lytchett House, 13 Freeland Park, Wareham Road", "addressLocality": "Poole", "addressCountry": "GB"}, "sameAs": ["https://www.instagram.com/chatmakky", "https://youtube.com/@chatmakky"]}</script>
 <script>
 document.addEventListener('click',function(e){var t=(e.target&&e.target.closest)?e.target.closest('.mm-fs-toggle'):null;if(!t){return;}e.preventDefault();var s=t.nextElementSibling;if(s&&s.classList.contains('mm-sub')){s.style.display=(s.style.display==='block')?'none':'block';}});
+
+/* hero lead rotator */
+(function(){var box=document.getElementById('cm-rotator');if(!box)return;var items=box.querySelectorAll('.cm-rot-item');if(items.length<2)return;if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var i=0;function show(n){for(var k=0;k<items.length;k++){var on=k===n;items[k].style.opacity=on?'1':'0';items[k].style.transform=on?'none':'translateY(8px)';items[k].style.pointerEvents=on?'auto':'none';}}setInterval(function(){i=(i+1)%items.length;show(i);},4000);})();
 </script>
 </body></html>
