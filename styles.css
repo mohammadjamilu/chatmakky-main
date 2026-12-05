@@ -1252,11 +1252,6 @@ body.theme-light .cm-hero2 .cm-trust-chip span{color:#5b5a86}
   .cm-hero2 .cm-trust-row{grid-template-columns:1fr}
 }
 
-.cm-rotator{display:grid}
-.cm-rotator .cm-rot-item{grid-area:1/1;opacity:0;transform:translateY(8px);transition:opacity .6s ease,transform .6s ease;pointer-events:none}
-.cm-rotator .cm-rot-item.is-active{opacity:1;transform:none;pointer-events:auto}
-@media (prefers-reduced-motion: reduce){.cm-rotator .cm-rot-item{transition:none}}
-
 .cm-strip{
     background:#0a0a1f;
     border-top:1px solid rgba(157,153,255,.14);
