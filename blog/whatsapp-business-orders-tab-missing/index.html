@@ -327,6 +327,23 @@
 </head>
 <body id="top">
 <header data-section="header">
+<style id="cm-country-dd">
+header .nav-dd{position:relative;display:inline-flex}
+header .nav-dd-caret{font-size:.72em;margin-left:2px}
+header .nav-dd-menu{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:240px;background:#14142e;border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:8px;z-index:400;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+header .nav-dd-menu::before{content:'';position:absolute;top:-16px;left:0;right:0;height:16px}
+header .nav-dd:hover .nav-dd-menu,header .nav-dd:focus-within .nav-dd-menu{display:block}
+header .nav-dd-link{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:10px 12px;border-radius:9px;color:#f3f0ff;text-decoration:none;font-size:.95rem;white-space:nowrap}
+header .nav-dd-link:hover{background:rgba(157,153,255,.14)}
+header .nav-dd-code{color:#b9b4e6;font-size:.85em}
+header .nav-dd-link.cur{color:#FECA3C;font-weight:700}
+header .nav-dd-link.cur .nav-dd-code{color:#FECA3C}
+.mm-sub{display:none}
+.mm-sub .mm-btn{justify-content:space-between}
+.mm-sub .mm-btn.cur{color:#FECA3C;border-color:#FECA3C}
+.mm-fs-toggle{cursor:pointer;font-family:inherit;background:rgba(255,255,255,0.03)}
+</style>
+
 
 
   
@@ -339,8 +356,15 @@
       <a class="nav-item" href="https://www.chatmakky.com/broadcast-marketing/">AI Bulk Marketing</a>
       <a class="nav-item" href="https://www.chatmakky.com/appointment-slot-booking/">AI Booking</a>
       <a class="nav-item" href="https://www.chatmakky.com/ai-website/">AI Website</a>
-      <a class="nav-item active" href="https://www.chatmakky.com/full-service/">Full Service</a>
-      <a class="nav-item" href="https://www.chatmakky.com/blog/">Blog</a>
+      <div class="nav-dd"><a class="nav-item" href="https://www.chatmakky.com/full-service/">Full Service <span class="nav-dd-caret">&#9662;</span></a><div class="nav-dd-menu">
+<a class="nav-dd-link" href="https://www.chatmakky.com/full-service-us/"><span>🇺🇸 USA</span></a>
+<a class="nav-dd-link" href="https://www.chatmakky.com/full-service-uk/"><span>🇬🇧 UK</span></a>
+<a class="nav-dd-link" href="https://www.chatmakky.com/full-service-ireland/"><span>🇮🇪 Ireland</span></a>
+<a class="nav-dd-link" href="https://www.chatmakky.com/full-service/"><span>🇦🇪 UAE</span></a>
+<a class="nav-dd-link" href="https://www.chatmakky.com/full-service-south-africa/"><span>🇿🇦 South Africa</span></a>
+<a class="nav-dd-link" href="https://www.chatmakky.com/full-service-malaysia/"><span>🇲🇾 Malaysia</span></a>
+</div></div>
+      <a class="nav-item active" href="https://www.chatmakky.com/blog/">Blog</a>
     </nav>
     <div class="nav-actions">
       <button class="btn btn-ghost theme-toggle" type="button" aria-label="Toggle theme"><i class="fa-regular fa-moon"></i></button>
@@ -409,7 +433,7 @@
           closeBtn.addEventListener('click', function (e) { e.stopPropagation(); setOpen(false); });
         }
         menu.addEventListener('click', function (e) { if (e.target === menu) { setOpen(false); } });
-        menu.querySelectorAll('.mm-btn').forEach(function (btn) {
+        menu.querySelectorAll('a.mm-btn').forEach(function (btn) {
           btn.addEventListener('click', function () { setOpen(false); });
         });
         document.addEventListener('keydown', function (e) {
@@ -508,7 +532,15 @@ body.theme-light .cta-box a{color:var(--primary-light)!important}
     <a class="mm-btn" href="https://www.chatmakky.com/broadcast-marketing/">AI Bulk Marketing</a>
     <a class="mm-btn" href="https://www.chatmakky.com/appointment-slot-booking/">AI Booking</a>
     <a class="mm-btn" href="https://www.chatmakky.com/ai-website/">AI Website</a>
-      <a class="mm-btn" href="https://www.chatmakky.com/full-service/">Full Service</a>
+      <button class="mm-btn mm-fs-toggle" type="button"><span>Full Service</span><span>&#9662;</span></button>
+<div class="mm-sub" style="display:none">
+<a class="mm-btn" href="https://www.chatmakky.com/full-service-us/"><span>🇺🇸 USA</span></a>
+<a class="mm-btn" href="https://www.chatmakky.com/full-service-uk/"><span>🇬🇧 UK</span></a>
+<a class="mm-btn" href="https://www.chatmakky.com/full-service-ireland/"><span>🇮🇪 Ireland</span></a>
+<a class="mm-btn" href="https://www.chatmakky.com/full-service/"><span>🇦🇪 UAE</span></a>
+<a class="mm-btn" href="https://www.chatmakky.com/full-service-south-africa/"><span>🇿🇦 South Africa</span></a>
+<a class="mm-btn" href="https://www.chatmakky.com/full-service-malaysia/"><span>🇲🇾 Malaysia</span></a>
+</div>
     <a class="mm-btn" href="https://www.chatmakky.com/blog/">Blog</a>
     <a class="mm-btn mm-btn-solid" href="https://app.chatmakky.com/subscriber/auth">Get Started Free</a>
     <a class="mm-btn" href="https://app.chatmakky.com/subscriber/auth">Sign up</a>
@@ -630,7 +662,7 @@ body.theme-light .cta-box a{color:var(--primary-light)!important}
                 </div>
                 <div>
                   <div class="partner-name">Chatbot Agency BD</div>
-                  <div class="partner-sub">Official partner in Bangladesh</div>
+                  <div class="partner-sub">Official partner in BD</div>
                 </div>
               </div>
               <div class="partner-socials">
@@ -672,5 +704,8 @@ body.theme-light .cta-box a{color:var(--primary-light)!important}
 <script src="https://app.chatmakky.com/widget.js" data-widget="11593776" async=""></script>
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "ChatMakky", "url": "https://www.chatmakky.com/", "logo": "https://paymegpt.com/api/landing-pages/images/landing-page-images%2F0%2F1786284317291_IMG_8969.PNG", "description": "AI agents for WhatsApp, Instagram, Facebook, TikTok and website chat.", "address": {"@type": "PostalAddress", "streetAddress": "Lytchett House, 13 Freeland Park, Wareham Road", "addressLocality": "Poole", "addressCountry": "GB"}, "sameAs": ["https://www.instagram.com/chatmakky", "https://youtube.com/@chatmakky"]}</script>
+<script>
+document.addEventListener('click',function(e){var t=(e.target&&e.target.closest)?e.target.closest('.mm-fs-toggle'):null;if(!t){return;}e.preventDefault();var s=t.nextElementSibling;if(s&&s.classList.contains('mm-sub')){s.style.display=(s.style.display==='block')?'none':'block';}});
+</script>
 </body>
 </html>
