@@ -1248,7 +1248,7 @@ header .nav-item{padding:10px 8px}
       letter-spacing:0.08em;
       text-transform:uppercase;
     }
-    #login .foot-col ul{
+    #login .foot-col ul{list-style:none;
       gap:8px;
       display:flex;
       flex-direction:column;
@@ -1505,6 +1505,26 @@ header .nav-item{padding:10px 8px}
         margin-top:18px !important;
       }
     }
+  
+/* ===== Footer in day mode: light text on the dark card ===== */
+body.theme-light #login .footer-card{color:#F1EFFF;border-color:rgba(157,153,255,.16)}
+body.theme-light #login a.logo{color:#FFFFFF!important}
+body.theme-light #login .foot-brand p{color:#C9C6EC}
+body.theme-light #login .foot-brand .address{color:#A6A2D6}
+body.theme-light #login .foot-col h5{color:#A6A2D6}
+body.theme-light #login .foot-col ul li a{color:#C9C6EC}
+body.theme-light #login .partner-name{color:#FFFFFF}
+body.theme-light #login .partner-sub{color:#A6A2D6}
+body.theme-light #login .partner-badge{color:#FECA3C!important;background:rgba(254,202,60,.14)!important;border-color:rgba(254,202,60,.35)!important}
+body.theme-light #login .foot-bottom{color:#A6A2D6}
+
+/* Footer partner bits in dark mode: bright and readable */
+body:not(.theme-light) #login .partner-badge{color:#FECA3C!important;background:rgba(254,202,60,.14)!important;border-color:rgba(254,202,60,.40)!important}
+body:not(.theme-light) #login .partner-ic{background:rgba(157,151,255,.16)!important;border:1px solid rgba(157,151,255,.40)!important;color:#B9B4FF!important}
+
+/* Footer partner chip in dark mode: visibly lighter chip, bright icon */
+body:not(.theme-light) #login .partner-ic{background:rgba(157,151,255,.32)!important;border-color:rgba(157,151,255,.55)!important}
+body:not(.theme-light) #login .partner-ic i{color:#E9E6FF!important}
 
 #fr-rail{position:absolute;width:28px;pointer-events:none;z-index:2;opacity:0;transition:opacity .4s}
 #fr-rail.ready{opacity:1}
