@@ -659,29 +659,39 @@ body.theme-light .bs-fig img{box-shadow:0 14px 34px rgba(70,64,224,0.14)}
   </table>
   </div>
   <p class="note">Chatrace math is its published contact ladder, per bot account. ChatMakky stays flat because contacts are unlimited on every plan.</p>
-  <div class="card" style="max-width:820px;margin:28px auto 0">
-    <h3>Try the numbers yourself</h3>
-    <p style="margin-bottom:14px">Pick your number of bots and the contacts on each list.</p>
-    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px">
-      <label style="flex:1 1 220px">Bots or client accounts<br>
-        <select id="cr-bots" style="width:100%;padding:10px;border-radius:8px;margin-top:6px">
-          <option value="1">1</option>
-          <option value="2">2</option>
-          <option value="3">3</option>
-          <option value="5">5</option>
-          <option value="10" selected>10</option>
-        </select></label>
-      <label style="flex:1 1 220px">Contacts per bot<br>
-        <select id="cr-contacts" style="width:100%;padding:10px;border-radius:8px;margin-top:6px">
-          <option value="39" selected>3,000</option>
-          <option value="99">10,000</option>
-          <option value="195">20,000</option>
-          <option value="290">30,000</option>
-          <option value="575">60,000</option>
-        </select></label>
+  <div class="card" style="max-width:980px;margin:28px auto 0">
+    <h3>True cost calculator</h3>
+    <p style="margin-bottom:18px">Move the sliders. Watch the Chatrace bill climb the ladder while the ChatMakky price stays flat.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:24px">
+      <div style="flex:1 1 320px">
+        <label style="display:block;margin-bottom:18px">
+          <span style="display:flex;justify-content:space-between;gap:10px"><span>Contacts on each bot&rsquo;s list</span><b id="cr-contacts-v">10,000</b></span>
+          <input id="cr-contacts" type="range" min="1000" max="60000" step="1000" value="10000" style="width:100%;accent-color:#4640E0;margin-top:8px">
+        </label>
+        <label style="display:block;margin-bottom:18px">
+          <span style="display:flex;justify-content:space-between;gap:10px"><span>Bots / businesses</span><b id="cr-bots-v">1</b></span>
+          <input id="cr-bots" type="range" min="1" max="10" step="1" value="1" style="width:100%;accent-color:#4640E0;margin-top:8px">
+        </label>
+        <label style="display:block;margin-bottom:6px">
+          <span style="display:flex;justify-content:space-between;gap:10px"><span>Team members</span><b id="cr-mem-v">3</b></span>
+          <input id="cr-mem" type="range" min="1" max="30" step="1" value="3" style="width:100%;accent-color:#4640E0;margin-top:8px">
+        </label>
+        <p class="note" style="margin:12px 0 0">Remember: Chatrace bills contacts whether you message them or not, so a quiet list still costs the same.</p>
+      </div>
+      <div style="flex:1 1 320px;background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:18px">
+        <p style="display:flex;justify-content:space-between;margin-bottom:8px"><span>Chatrace Pro, first bot</span><b id="cr-base">$99</b></p>
+        <p style="display:flex;justify-content:space-between;margin-bottom:8px"><span>Extra bots</span><b id="cr-xbots">$0</b></p>
+        <p style="display:flex;justify-content:space-between;margin-bottom:12px"><span>Team members</span><b>Unlimited, included</b></p>
+        <p style="display:flex;justify-content:space-between;border-top:1px solid var(--line-strong);padding-top:12px;margin-bottom:8px"><span><b>Chatrace total</b></span><b id="cr-total">$99/mo</b></p>
+        <p style="margin-bottom:6px;color:var(--muted)">+ WhatsApp / Meta fees: extra, and not shown on their pricing page</p>
+        <div style="background:#23235C;border-radius:10px;padding:14px 16px;margin-top:12px">
+          <span style="color:#FECA3C;font-weight:800;font-size:1.12rem" id="cr-cm">ChatMakky flat: $12/mo (Basic)</span>
+        </div>
+        <p id="cr-save" style="margin-top:12px;color:var(--text);font-weight:700">You save $87 a month, $1,044 a year</p>
+        <p class="note" style="margin:8px 0 0">ChatMakky runs on your own AI key, and Meta WhatsApp fees apply there too. The saving above is the platform bill.</p>
+      </div>
     </div>
-    <p id="cr-out" style="color:var(--text);font-size:1.02rem"></p>
-    <script>(function(){function calc(){var b=parseInt(document.getElementById("cr-bots").value,10);var per=parseInt(document.getElementById("cr-contacts").value,10);var cr=b*per;var cm=b<=1?12:(b<=3?24:68);var cmName=b<=1?"Basic":(b<=3?"Advanced":"Agency");document.getElementById("cr-out").innerHTML="Chatrace Pro: about <b>$"+cr+"/month</b> for "+b+" bot account(s), before WhatsApp fees. ChatMakky "+cmName+": <b>$"+cm+"/month</b> flat, contacts unlimited.";}document.getElementById("cr-bots").addEventListener("change",calc);document.getElementById("cr-contacts").addEventListener("change",calc);calc();})();</script>
+    <script>(function(){function fmt(n){return "$"+n.toLocaleString("en-US");}function ladder(c){if(c<=3000)return 39;if(c<=10000)return 99;if(c<=20000)return 195;if(c<=30000)return 290;if(c<=40000)return 385;if(c<=50000)return 480;return 575;}function cmPlan(b,m){if(b<=1&&m<=4)return[12,"Basic"];if(b<=3&&m<=10)return[24,"Advanced"];return[68,"Agency"];}function calc(){var c=parseInt(document.getElementById("cr-contacts").value,10);var b=parseInt(document.getElementById("cr-bots").value,10);var m=parseInt(document.getElementById("cr-mem").value,10);document.getElementById("cr-contacts-v").textContent=c.toLocaleString("en-US");document.getElementById("cr-bots-v").textContent=b;document.getElementById("cr-mem-v").textContent=m;var base=ladder(c);var xb=Math.max(0,b-1)*base;var total=base+xb;document.getElementById("cr-base").textContent=fmt(base);document.getElementById("cr-xbots").textContent=fmt(xb);document.getElementById("cr-total").textContent=fmt(total)+"/mo";var cm=cmPlan(b,m);document.getElementById("cr-cm").textContent="ChatMakky flat: "+fmt(cm[0])+"/mo ("+cm[1]+")";var s=total-cm[0];document.getElementById("cr-save").textContent="You save "+fmt(s)+" a month, "+fmt(s*12)+" a year";}["cr-contacts","cr-bots","cr-mem"].forEach(function(id){document.getElementById(id).addEventListener("input",calc);});calc();})();</script>
   </div>
 </section>
 
