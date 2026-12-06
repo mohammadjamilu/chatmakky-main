@@ -363,6 +363,22 @@ fbq('track', 'PageView');
 <body>
 
 <header data-section="header">
+<style id="cm-country-dd">
+header .nav-dd{position:relative;display:inline-flex}
+header .nav-dd-caret{font-size:.72em;margin-left:2px}
+header .nav-dd-menu{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:240px;background:#14142e;border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:8px;z-index:400;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+header .nav-dd-menu::before{content:'';position:absolute;top:-16px;left:0;right:0;height:16px}
+header .nav-dd:hover .nav-dd-menu,header .nav-dd:focus-within .nav-dd-menu{display:block}
+header .nav-dd-link{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:10px 12px;border-radius:9px;color:#f3f0ff;text-decoration:none;font-size:.95rem;white-space:nowrap}
+header .nav-dd-link:hover{background:rgba(157,153,255,.14)}
+header .nav-dd-code{color:#b9b4e6;font-size:.85em}
+header .nav-dd-link.cur{color:#FECA3C;font-weight:700}
+header .nav-dd-link.cur .nav-dd-code{color:#FECA3C}
+.mm-sub{display:none}
+.mm-sub .mm-btn{justify-content:space-between}
+.mm-sub .mm-btn.cur{color:#FECA3C;border-color:#FECA3C}
+.mm-fs-toggle{cursor:pointer;font-family:inherit;background:rgba(255,255,255,0.03)}
+</style>
 
 
   
@@ -375,7 +391,14 @@ fbq('track', 'PageView');
       <a class="nav-item" href="https://www.chatmakky.com/broadcast-marketing/">AI Bulk Marketing</a>
       <a class="nav-item" href="https://www.chatmakky.com/appointment-slot-booking/">AI Booking</a>
       <a class="nav-item" href="https://www.chatmakky.com/ai-website/">AI Website</a>
-      <a class="nav-item" href="https://www.chatmakky.com/full-service/">Full Service</a>
+      <div class="nav-dd"><a class="nav-item" href="https://www.chatmakky.com/full-service/">Full Service <span class="nav-dd-caret">&#9662;</span></a><div class="nav-dd-menu">
+<a class="nav-dd-link" href="https://www.chatmakky.com/full-service-us/"><span>🇺🇸 USA</span></a>
+<a class="nav-dd-link" href="https://www.chatmakky.com/full-service-uk/"><span>🇬🇧 UK</span></a>
+<a class="nav-dd-link" href="https://www.chatmakky.com/full-service-ireland/"><span>🇮🇪 Ireland</span></a>
+<a class="nav-dd-link" href="https://www.chatmakky.com/full-service/"><span>🇦🇪 UAE</span></a>
+<a class="nav-dd-link" href="https://www.chatmakky.com/full-service-south-africa/"><span>🇿🇦 South Africa</span></a>
+<a class="nav-dd-link" href="https://www.chatmakky.com/full-service-malaysia/"><span>🇲🇾 Malaysia</span></a>
+</div></div>
       <a class="nav-item" href="https://www.chatmakky.com/blog/">Blog</a>
     </nav>
     <div class="nav-actions">
@@ -614,12 +637,21 @@ body.theme-light .price-trial{color:var(--secondary);}
     <a class="mm-btn" href="https://www.chatmakky.com/broadcast-marketing/">AI Bulk Marketing</a>
     <a class="mm-btn" href="https://www.chatmakky.com/appointment-slot-booking/">AI Booking</a>
     <a class="mm-btn" href="https://www.chatmakky.com/ai-website/">AI Website</a>
-      <a class="mm-btn" href="https://www.chatmakky.com/full-service/">Full Service</a>
+      <button class="mm-btn mm-fs-toggle" type="button"><span>Full Service</span><span>&#9662;</span></button>
+<div class="mm-sub" style="display:none">
+<a class="mm-btn" href="https://www.chatmakky.com/full-service-us/"><span>🇺🇸 USA</span></a>
+<a class="mm-btn" href="https://www.chatmakky.com/full-service-uk/"><span>🇬🇧 UK</span></a>
+<a class="mm-btn" href="https://www.chatmakky.com/full-service-ireland/"><span>🇮🇪 Ireland</span></a>
+<a class="mm-btn" href="https://www.chatmakky.com/full-service/"><span>🇦🇪 UAE</span></a>
+<a class="mm-btn" href="https://www.chatmakky.com/full-service-south-africa/"><span>🇿🇦 South Africa</span></a>
+<a class="mm-btn" href="https://www.chatmakky.com/full-service-malaysia/"><span>🇲🇾 Malaysia</span></a>
+</div>
     <a class="mm-btn" href="https://www.chatmakky.com/blog/">Blog</a>
     <a class="mm-btn mm-btn-solid" href="https://app.chatmakky.com/subscriber/auth">Get Started Free</a>
     <a class="mm-btn" href="https://app.chatmakky.com/subscriber/auth">Sign up</a>
   </div>
 </div>
+<script>document.addEventListener('click',function(e){var t=(e.target&&e.target.closest)?e.target.closest('.mm-fs-toggle'):null;if(!t){return;}e.preventDefault();var s=t.nextElementSibling;if(s&&s.classList.contains('mm-sub')){s.style.display=(s.style.display==='block')?'none':'block';}});</script>
 
 <main id="top" data-section="section-2">
 <section class="hero" data-section="hero">
@@ -899,6 +931,16 @@ body.theme-light .price-trial{color:var(--secondary);}
 </main>
 
 <footer id="login" data-section="footer">
+<style id="cm-footer-align">
+/* cm-footer-align: LEGAL as its own top-aligned column; tidy tablet/mobile layout */
+#login .footer-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.8fr) minmax(0,.8fr) minmax(0,.8fr) minmax(0,1.15fr)!important;grid-template-areas:"brand product company legal partner"!important}
+@media (max-width:1024px) and (min-width:769px){
+#login .footer-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-areas:"brand brand brand" "product company legal" "partner partner partner"!important;gap:26px 24px!important}
+}
+@media (max-width:768px){
+#login .footer-grid{grid-template-columns:1fr 1fr!important;grid-template-areas:"brand brand" "product company" "legal ." "partner partner"!important;gap:24px 20px!important}
+}
+</style>
   
 
   <div class="wrap" style="padding-top:22px; padding-bottom:18px;">
@@ -915,13 +957,13 @@ body.theme-light .price-trial{color:var(--secondary);}
               <div>
                 <div class="flow-caption" style="margin-bottom:10px;">Follow us</div>
                 <div class="social-row">
-                  <a href="https://www.facebook.com/share/1EZanVmRac/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="ChatMakky Facebook" title="ChatMakky Facebook" class="social-icon" style="background:linear-gradient(135deg, #1877F2, #2E8BFF); box-shadow:0 8px 16px rgba(24,119,242,0.18);">
+                  <a href="https://www.facebook.com/Chatmakky" target="_blank" rel="noopener" aria-label="ChatMakky Facebook" title="ChatMakky Facebook" class="social-icon" style="background:linear-gradient(135deg, #1877F2, #2E8BFF); box-shadow:0 8px 16px rgba(24,119,242,0.18);">
                     <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
                   </a>
                   <a href="mailto:support@chatmakky.com" target="_blank" rel="noopener" aria-label="ChatMakky Email" title="ChatMakky Email" class="social-icon" style="background:linear-gradient(135deg, #1B7CFF, #4FA3FF); box-shadow:0 8px 16px rgba(27,124,255,0.18);">
                     <i class="fa-solid fa-envelope" aria-hidden="true"></i>
                   </a>
-                  <a href="https://www.instagram.com/chatmakky?igsh=dTJ5YjAwajVnZTJn&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="ChatMakky Instagram" title="ChatMakky Instagram" class="social-icon" style="background:radial-gradient(circle at 30% 110%, #FDF497 0%, #FD5949 30%, #D6249F 55%, #285AEB 90%); box-shadow:0 8px 16px rgba(214,36,159,0.18);">
+                  <a href="https://www.instagram.com/chatmakky" target="_blank" rel="noopener" aria-label="ChatMakky Instagram" title="ChatMakky Instagram" class="social-icon" style="background:radial-gradient(circle at 30% 110%, #FDF497 0%, #FD5949 30%, #D6249F 55%, #285AEB 90%); box-shadow:0 8px 16px rgba(214,36,159,0.18);">
                     <i class="fa-brands fa-instagram" aria-hidden="true"></i>
                   </a>
 <a href="https://youtube.com/@chatmakky?si=_xPwEPrTeMypzdGJ" target="_blank" rel="noopener" aria-label="ChatMakky YouTube" title="ChatMakky YouTube" class="social-icon" style="background:linear-gradient(135deg, #FF1E1E, #FF4B4B); box-shadow:0 8px 16px rgba(255,30,30,0.18);">
@@ -937,8 +979,8 @@ body.theme-light .price-trial{color:var(--secondary);}
           <div class="gi-product foot-col">
             <h5>PRODUCT</h5>
             <ul>
-              <li><a href="https://www.chatmakky.com/#channels">Channels</a></li>
-              <li><a href="https://www.chatmakky.com/#features">Features</a></li>
+              <li><a href="https://www.chatmakky.com/ai-agent/">Channels</a></li>
+              <li><a href="https://www.chatmakky.com/ai-agent/#features">Features</a></li>
               <li><a href="https://www.chatmakky.com/pricing/">Pricing</a></li>
             </ul>
           </div>
@@ -946,22 +988,20 @@ body.theme-light .price-trial{color:var(--secondary);}
           <div class="gi-company foot-col">
             <h5>COMPANY</h5>
             <ul>
-              <li><a href="https://www.chatmakky.com/privacy-policy/">Privacy policy</a></li>
-              <li><a href="https://www.chatmakky.com/terms-of-service/">Terms of service</a></li>
-              <li><a href="mailto:support@chatmakky.com">Contact</a></li>
+              <li><a href="https://www.chatmakky.com/contact/">Contact us</a></li>
             </ul>
           </div>
 
           <div class="gi-partner">
             <div class="partner-card">
-              <div class="partner-badge">Official Partner</div>
+              <div class="partner-badge" style="background:#FECA3C!important;color:#171738!important;border:1px solid #FECA3C!important">Official Partner</div>
               <div class="partner-head">
-                <div class="partner-ic">
-                  <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+                <div class="partner-ic" style="background:#23235C!important;border:1px solid rgba(254,202,60,.55)!important;color:#FECA3C!important">
+                  <i class="fa-solid fa-handshake" aria-hidden="true" style="color:#FECA3C!important"></i>
                 </div>
                 <div>
                   <div class="partner-name">Chatbot Agency BD</div>
-                  <div class="partner-sub">Official partner in Bangladesh</div>
+                  <div class="partner-sub">Official partner in BD</div>
                 </div>
               </div>
               <div class="partner-socials">
