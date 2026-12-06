@@ -1167,7 +1167,91 @@ body:not(.theme-light){--primary-light:#9D97FF!important;--secondary-light:#C77D
         <div style="flex:1.35 1 340px;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px">
           <h2 style="margin-bottom:6px">Send us a message</h2>
           <p style="color:var(--muted);margin-bottom:18px">We usually reply within a few hours.</p>
-          <script src="https://app.chatmakky.com/forms-embed.js" data-form="4f9zonu4" async></script>
+          <style id="cm-cform-fix">
+.cm-cform{display:flex;flex-direction:column;gap:16px;text-align:left}
+.cm-cform .cm-f{display:flex;flex-direction:column;gap:7px}
+.cm-cform label{font-size:.9rem;font-weight:600;color:var(--text)}
+.cm-cform label .req{color:#E5484D}
+.cm-cform input,.cm-cform select,.cm-cform textarea{width:100%;box-sizing:border-box;background:var(--bg);border:1px solid var(--line-strong);border-radius:10px;padding:12px 14px;color:var(--text);font:inherit;font-size:.95rem;line-height:1.45;outline:none;transition:border-color .15s ease}
+.cm-cform input::placeholder,.cm-cform textarea::placeholder{color:var(--muted-2)}
+.cm-cform input:focus,.cm-cform select:focus,.cm-cform textarea:focus{border-color:#FECA3C}
+.cm-cform select{appearance:none;-webkit-appearance:none;padding-right:42px;background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="8" viewBox="0 0 12 8"><path d="M1 1l5 5 5-5" fill="none" stroke="%238A87B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>');background-repeat:no-repeat;background-position:right 15px center;cursor:pointer}
+.cm-cform select:invalid{color:var(--muted-2)}
+.cm-cform select option{background:var(--surface-2);color:var(--text)}
+.cm-cform textarea{resize:vertical;min-height:112px}
+.cm-cform-btn{width:100%;background:#FECA3C;color:#171738;border:0;border-radius:100px;padding:13px 22px;font:inherit;font-weight:700;font-size:.98rem;cursor:pointer;transition:transform .15s ease,opacity .15s ease}
+.cm-cform-btn:hover{transform:translateY(-1px)}
+.cm-cform-btn[disabled]{opacity:.55;cursor:wait;transform:none}
+.cm-cform-err{color:#FF8A8A;font-size:.9rem;line-height:1.55}
+body.theme-light .cm-cform-err{color:#C81E1E}
+.cm-cform-done{text-align:center;padding:30px 8px 22px}
+.cm-cform-done i{color:var(--success);font-size:2.1rem;margin-bottom:12px}
+.cm-cform-done p{color:var(--text);font-size:1.02rem;line-height:1.6;max-width:420px;margin:0 auto}
+</style>
+          <form id="cm-contact-form" class="cm-cform" action="https://app.chatmakky.com/api/public/forms/4f9zonu4/submit" method="post">
+            <div class="cm-f">
+              <label for="cm-f-name">Full name <span class="req">*</span></label>
+              <input id="cm-f-name" type="text" name="name" placeholder="Enter your full name" autocomplete="name" required>
+            </div>
+            <div class="cm-f">
+              <label for="cm-f-email">Work email <span class="req">*</span></label>
+              <input id="cm-f-email" type="email" name="email" placeholder="Enter your work email" autocomplete="email" required>
+            </div>
+            <div class="cm-f">
+              <label for="cm-f-phone">Phone</label>
+              <input id="cm-f-phone" type="tel" name="phone" placeholder="Enter your phone number" autocomplete="tel">
+            </div>
+            <div class="cm-f">
+              <label for="cm-f-business">Business name</label>
+              <input id="cm-f-business" type="text" name="business_name" placeholder="Enter your business name" autocomplete="organization">
+            </div>
+            <div class="cm-f">
+              <label for="cm-f-topic">What can we help with? <span class="req">*</span></label>
+              <select id="cm-f-topic" name="what_can_we_help_with" required>
+                <option value="" disabled selected>Select an option</option>
+                <option value="questions_about_plans_and_pricing">Questions about plans and pricing</option>
+                <option value="full_service_done_for_you_setup">Full Service: done-for-you setup</option>
+                <option value="setting_up_my_ai_agents">Setting up my AI agents</option>
+                <option value="help_with_my_account">Help with my account</option>
+                <option value="agency_and_partnerships">Agency and partnerships</option>
+                <option value="something_else">Something else</option>
+              </select>
+            </div>
+            <div class="cm-f">
+              <label for="cm-f-message">Message <span class="req">*</span></label>
+              <textarea id="cm-f-message" name="message" placeholder="Tell us how we can help" required></textarea>
+            </div>
+            <p class="cm-cform-err" id="cm-cform-err" style="display:none">Something went wrong and your message was not sent. Please try again, or email us at <a href="mailto:support@chatmakky.com">support@chatmakky.com</a>.</p>
+            <button type="submit" class="cm-cform-btn" id="cm-cform-btn">Send message</button>
+          </form>
+          <div class="cm-cform-done" id="cm-cform-done" style="display:none">
+            <i class="fa-solid fa-circle-check"></i>
+            <p>Thanks, your message is on its way. We usually reply within a few hours.</p>
+          </div>
+          <script>
+(function(){
+  var form=document.getElementById('cm-contact-form');
+  if(!form)return;
+  var btn=document.getElementById('cm-cform-btn');
+  var err=document.getElementById('cm-cform-err');
+  var done=document.getElementById('cm-cform-done');
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    err.style.display='none';
+    btn.disabled=true;
+    var old=btn.textContent;
+    btn.textContent='Sending...';
+    function val(n){var el=form.querySelector('[name="'+n+'"]');return el?el.value.trim():'';}
+    var data={name:val('name'),email:val('email'),what_can_we_help_with:val('what_can_we_help_with'),message:val('message')};
+    var ph=val('phone');if(ph)data.phone=ph;
+    var bn=val('business_name');if(bn)data.business_name=bn;
+    fetch('https://app.chatmakky.com/api/public/forms/4f9zonu4/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+    .then(function(r){if(!r.ok)throw new Error('submit failed');return r.json().catch(function(){return{};});})
+    .then(function(){form.style.display='none';done.style.display='block';})
+    .catch(function(){btn.disabled=false;btn.textContent=old;err.style.display='block';});
+  });
+})();
+</script>
           <p style="color:var(--muted-2);font-size:.85rem;text-align:center;margin-top:14px">By sending this you agree to be contacted about your request. We never share your details.</p>
         </div>
       </div>
