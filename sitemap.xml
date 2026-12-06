@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/blog/ai-agent-setup-time/</loc>
+    <lastmod>2026-12-06T17:13:57.978Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/blog/ai-agent-first-30-days/</loc>
     <lastmod>2026-12-06T17:13:48.693Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -343,11 +348,6 @@
   <url>
     <loc>https://www.chatmakky.com/blog/is-ai-chatbot-safe-customer-data/</loc>
     <lastmod>2026-12-06T16:59:36.808Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/blog/ai-agent-setup-time/</loc>
-    <lastmod>2026-12-06T16:59:27.102Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
