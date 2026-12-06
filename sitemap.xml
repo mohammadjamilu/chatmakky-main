@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/homepage-preview/</loc>
+    <lastmod>2026-12-06T17:24:23.531Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/home-lava/</loc>
     <lastmod>2026-12-06T17:23:25.773Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -383,11 +388,6 @@
   <url>
     <loc>https://www.chatmakky.com/whatsapp-chatbot-for-clinics/</loc>
     <lastmod>2026-12-06T17:09:59.723Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/homepage-preview/</loc>
-    <lastmod>2026-12-06T17:09:51.170Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
