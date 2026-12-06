@@ -1132,6 +1132,7 @@ body:not(.theme-light){--primary-light:#9D97FF!important;--secondary-light:#C77D
 /* hero eyebrow restyle 2026-12-06: white text in night mode, navy in day mode; inline-block so the forced <br> line break works (flex swallows <br>) */
 .cm-hero-left .eyebrow{display:inline-block!important;color:#fff!important}
 body.theme-light .cm-hero-left .eyebrow{color:#1B1B4C!important}
+@media (max-width:560px){.cm-hero-left .eyebrow{font-size:min(2.7vw,.82rem);padding:7px 11px}}
 </style>
 </header>
 <div id="mobile-menu" class="mobile-menu-overlay" aria-hidden="true">
