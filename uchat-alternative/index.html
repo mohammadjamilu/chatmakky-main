@@ -659,28 +659,41 @@ body.theme-light .bs-fig img{box-shadow:0 14px 34px rgba(70,64,224,0.14)}
   </table>
   </div>
   <p class="note">UChat math: $15 base with 1,000 bot users, plus $5 per extra 1,000 up to 5,000 users, plus $20 per extra 5,000 after that. Your AI provider bill and any extra bots or members come on top. ChatMakky stays flat because contacts are unlimited. Need more agents, not more contacts? Advanced is $24 for 3 agents and Agency is $68 for 10 agents, still flat at any contact count.</p>
-  <div class="card" style="max-width:820px;margin:28px auto 0">
-    <h3>Try the numbers yourself</h3>
-    <p style="margin-bottom:14px">Pick how many people have ever messaged your bot, and the ChatMakky plan you would use.</p>
-    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px">
-      <label style="flex:1 1 220px">People who ever messaged (all time)<br>
-        <select id="uc-users" style="width:100%;padding:10px;border-radius:8px;margin-top:6px">
-          <option value="1000">1,000</option>
-          <option value="5000">5,000</option>
-          <option value="10000" selected>10,000</option>
-          <option value="25000">25,000</option>
-          <option value="50000">50,000</option>
-          <option value="100000">100,000</option>
-        </select></label>
-      <label style="flex:1 1 220px">ChatMakky plan<br>
-        <select id="uc-plan" style="width:100%;padding:10px;border-radius:8px;margin-top:6px">
-          <option value="12" selected>Basic, $12 (1 agent)</option>
-          <option value="24">Advanced, $24 (3 agents)</option>
-          <option value="68">Agency, $68 (10 agents)</option>
-        </select></label>
+  <div class="card" style="max-width:980px;margin:28px auto 0">
+    <h3>True cost calculator</h3>
+    <p style="margin-bottom:18px">Move the sliders. Watch the UChat bill grow while the ChatMakky price stays flat.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:24px">
+      <div style="flex:1 1 320px">
+        <label style="display:block;margin-bottom:18px">
+          <span style="display:flex;justify-content:space-between;gap:10px"><span>People who have EVER messaged the bot</span><b id="uc-users-v">10,000</b></span>
+          <input id="uc-users" type="range" min="1000" max="100000" step="500" value="10000" style="width:100%;accent-color:#4640E0;margin-top:8px">
+        </label>
+        <label style="display:block;margin-bottom:18px">
+          <span style="display:flex;justify-content:space-between;gap:10px"><span>Bots / businesses</span><b id="uc-bots-v">1</b></span>
+          <input id="uc-bots" type="range" min="1" max="10" step="1" value="1" style="width:100%;accent-color:#4640E0;margin-top:8px">
+        </label>
+        <label style="display:block;margin-bottom:6px">
+          <span style="display:flex;justify-content:space-between;gap:10px"><span>Team members</span><b id="uc-mem-v">3</b></span>
+          <input id="uc-mem" type="range" min="1" max="30" step="1" value="3" style="width:100%;accent-color:#4640E0;margin-top:8px">
+        </label>
+        <p class="note" style="margin:12px 0 0">Remember: UChat counts all-time engagers, not monthly actives, so the first slider only ever grows.</p>
+      </div>
+      <div style="flex:1 1 320px;background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:18px">
+        <p style="display:flex;justify-content:space-between;margin-bottom:8px"><span>UChat Business plan (base)</span><b id="uc-base">$15</b></p>
+        <p style="display:flex;justify-content:space-between;margin-bottom:8px"><span>Extra bot users</span><b id="uc-xusers">$40</b></p>
+        <p style="display:flex;justify-content:space-between;margin-bottom:8px"><span>Extra bots</span><b id="uc-xbots">$0</b></p>
+        <p style="display:flex;justify-content:space-between;margin-bottom:12px"><span>Extra team members</span><b id="uc-xmem">$0</b></p>
+        <p style="display:flex;justify-content:space-between;border-top:1px solid var(--line-strong);padding-top:12px;margin-bottom:8px"><span><b>UChat total</b></span><b id="uc-total">$55/mo</b></p>
+        <p style="margin-bottom:6px;color:var(--muted)">+ your own OpenAI or Claude API bill: extra</p>
+        <p style="margin-bottom:6px;color:var(--muted)">+ WhatsApp / Meta fees: extra</p>
+        <div style="background:#23235C;border-radius:10px;padding:14px 16px;margin-top:12px">
+          <span style="color:#FECA3C;font-weight:800;font-size:1.12rem" id="uc-cm">ChatMakky flat: $12/mo (Basic)</span>
+        </div>
+        <p id="uc-save" style="margin-top:12px;color:var(--text);font-weight:700">You save $43 a month, $516 a year</p>
+        <p class="note" style="margin:8px 0 0">ChatMakky also runs on your own AI key, so AI usage cost is similar on both sides. The saving above is the platform bill.</p>
+      </div>
     </div>
-    <p id="uc-out" style="color:var(--text);font-size:1.02rem"></p>
-    <script>(function(){function calc(){var u=parseInt(document.getElementById("uc-users").value,10);var p=parseInt(document.getElementById("uc-plan").value,10);var c=15;if(u>1000){var e=u-1000;var low=Math.min(e,4000);c+=Math.ceil(low/1000)*5;var rest=e-4000;if(rest>0){c+=Math.ceil(rest/5000)*20;}}document.getElementById("uc-out").innerHTML="UChat Business: about <b>$"+c+"/month</b>, before your AI provider bill and add-ons. ChatMakky: <b>$"+p+"/month</b> flat, at any contact count.";}document.getElementById("uc-users").addEventListener("change",calc);document.getElementById("uc-plan").addEventListener("change",calc);calc();})();</script>
+    <script>(function(){function fmt(n){return "$"+n.toLocaleString("en-US");}function usersExtra(u){if(u<=1000)return 0;var e=u-1000;var low=Math.min(e,4000);var x=Math.ceil(low/1000)*5;var rest=e-4000;if(rest>0)x+=Math.ceil(rest/5000)*20;return x;}function cmPlan(b,m){if(b<=1&&m<=4)return[12,"Basic"];if(b<=3&&m<=10)return[24,"Advanced"];return[68,"Agency"];}function calc(){var u=parseInt(document.getElementById("uc-users").value,10);var b=parseInt(document.getElementById("uc-bots").value,10);var m=parseInt(document.getElementById("uc-mem").value,10);document.getElementById("uc-users-v").textContent=u.toLocaleString("en-US");document.getElementById("uc-bots-v").textContent=b;document.getElementById("uc-mem-v").textContent=m;var xu=usersExtra(u);var xb=Math.max(0,b-1)*10;var xm=Math.max(0,m-5)*10;var total=15+xu+xb+xm;document.getElementById("uc-base").textContent=fmt(15);document.getElementById("uc-xusers").textContent=fmt(xu);document.getElementById("uc-xbots").textContent=fmt(xb);document.getElementById("uc-xmem").textContent=fmt(xm);document.getElementById("uc-total").textContent=fmt(total)+"/mo";var cm=cmPlan(b,m);document.getElementById("uc-cm").textContent="ChatMakky flat: "+fmt(cm[0])+"/mo ("+cm[1]+")";var s=total-cm[0];document.getElementById("uc-save").textContent="You save "+fmt(s)+" a month, "+fmt(s*12)+" a year";}["uc-users","uc-bots","uc-mem"].forEach(function(id){document.getElementById(id).addEventListener("input",calc);});calc();})();</script>
   </div>
 </section>
 
