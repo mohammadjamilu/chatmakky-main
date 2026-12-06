@@ -1129,6 +1129,9 @@ body.theme-light .cm-sub.cm-prem .cm-cta-card .cm-money{background:none!importan
 
 /* dark mode: keep light accents readable (the navy accent vars are for day mode) */
 body:not(.theme-light){--primary-light:#9D97FF!important;--secondary-light:#C77DFF!important}
+/* hero eyebrow restyle 2026-12-06: white text in night mode, navy in day mode; inline-block so the forced <br> line break works (flex swallows <br>) */
+.cm-hero-left .eyebrow{display:inline-block!important;color:#fff!important}
+body.theme-light .cm-hero-left .eyebrow{color:#1B1B4C!important}
 </style>
 </header>
 <div id="mobile-menu" class="mobile-menu-overlay" aria-hidden="true">
@@ -1243,7 +1246,7 @@ body.theme-light .cm-sub.cm-prem .cm-cta{box-shadow:0 12px 28px rgba(23,23,56,.1
 
   <div class="cm-hero-grid">
     <div class="cm-hero-left">
-      <div class="eyebrow">AI AGENT FOR WHATSAPP · FACEBOOK · INSTAGRAM · TIKTOK · TELEGRAM · WEBSITE</div>
+      <div class="eyebrow">AI AGENT FOR WHATSAPP · FACEBOOK · INSTAGRAM · TIKTOK<br>TELEGRAM · WEBSITE</div>
       <h1 id="cm-sub-title" class="cm-rv d1"><span class="cm-h1-line">One subscription.</span><br><span class="cm-grad cm-h1-line">Zero extra bills.</span></h1>
       <div class="cm-lead cm-rv d1 cm-rotator" id="cm-rotator" style="display:grid">
 <span class="cm-rot-item is-active" style="grid-area:1/1;opacity:1;transform:none;transition:opacity .55s ease,transform .55s ease,filter .55s ease;pointer-events:auto">Every customer gets a reply in seconds, day and night. One agent covers WhatsApp, Instagram, Facebook, TikTok and your website.</span>
