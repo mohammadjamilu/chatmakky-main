@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/blog/</loc>
+    <lastmod>2026-12-07T11:58:02.898Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/blog/whatsapp-business-api-pricing-us/</loc>
     <lastmod>2026-12-07T11:57:41.310Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -78,11 +83,6 @@
   <url>
     <loc>https://www.chatmakky.com/ai-agent-for-travel-agencies/</loc>
     <lastmod>2026-12-06T20:16:24.866Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/blog/</loc>
-    <lastmod>2026-12-06T20:16:05.422Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
