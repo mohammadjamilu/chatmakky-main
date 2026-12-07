@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/manychat-alternative/</loc>
+    <lastmod>2026-12-07T21:25:23.217Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/homepage-preview/</loc>
     <lastmod>2026-12-07T21:25:09.689Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -418,11 +423,6 @@
   <url>
     <loc>https://www.chatmakky.com/home-lava/</loc>
     <lastmod>2026-12-07T21:05:50.845Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/manychat-alternative/</loc>
-    <lastmod>2026-12-07T20:59:13.140Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
