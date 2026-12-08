@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/full-service-south-africa/</loc>
+    <lastmod>2026-12-08T11:12:56.203Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.chatmakky.com/</loc>
+    <lastmod>2026-12-08T11:12:54.464Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/full-service-ireland/</loc>
     <lastmod>2026-12-08T11:12:41.464Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -113,11 +123,6 @@
   <url>
     <loc>https://www.chatmakky.com/blog/best-facebook-messenger-chatbots/</loc>
     <lastmod>2026-12-07T21:24:07.738Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/full-service-south-africa/</loc>
-    <lastmod>2026-12-07T21:23:40.837Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -433,11 +438,6 @@
   <url>
     <loc>https://www.chatmakky.com/ai-agent-for-business-setup/</loc>
     <lastmod>2026-12-07T21:11:11.199Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/</loc>
-    <lastmod>2026-12-07T21:10:25.783Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
