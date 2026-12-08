@@ -618,4 +618,6 @@ body.theme-light .cm-wow-tools-count{color:#B97E00}
 .cm-wow-done.show{opacity:1;transform:none}
 .cm-wow-done p{line-height:1.6;margin:5px 0 0;color:var(--text)}
 @media (min-width:641px){.cm-wow-step{grid-template-columns:auto 1fr auto}.cm-wow-toolres{grid-column:auto;margin-top:0}}
+
+body.theme-light .cm-wow-tile[data-ai="grok"] .cm-wow-ic{color:#14161C!important;background:rgba(20,22,28,.09)!important}
 @media (max-width:640px){.cm-wow-tiles{grid-template-columns:repeat(2,1fr)}.cm-wow-link{display:none}.cm-wow-vlink{display:flex;flex-direction:column;align-items:center;margin-top:6px}.cm-wow-vline{width:2px;height:34px;background-image:linear-gradient(rgba(254,202,60,.9) 55%,transparent 45%);background-size:2px 12px;animation:cmWowFlowV 0.7s linear infinite}.cm-wow-node-m{margin-top:2px}@keyframes cmWowFlowV{to{background-position:0 12px}}.cm-wow-screen{margin-top:14px}}
