@@ -1506,3 +1506,11 @@ body:not(.theme-light) #login .partner-ic{background:rgba(157,151,255,.16)!impor
 /* Footer partner chip in dark mode: visibly lighter chip, bright icon */
 body:not(.theme-light) #login .partner-ic{background:rgba(157,151,255,.32)!important;border-color:rgba(157,151,255,.55)!important}
 body:not(.theme-light) #login .partner-ic i{color:#E9E6FF!important}
+/* cm-contact-text: brighter readable text on the contact page, both modes */
+:root{--contact-text:#C9C9EA}
+body.theme-light{--contact-text:#3F3F66}
+#contact p,#contact ul{color:var(--contact-text)}
+.hero .lead{color:var(--contact-text)}
+.hero .hero-note{color:var(--contact-text)}
+.cm-cform .cm-f-hint{color:var(--contact-text)!important}
+.cm-cform input::placeholder,.cm-cform textarea::placeholder{color:var(--contact-text);opacity:.7}
