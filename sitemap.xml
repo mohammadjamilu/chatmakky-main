@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/blog/</loc>
+    <lastmod>2026-12-09T07:53:21.414Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/ai-website/</loc>
     <lastmod>2026-12-09T07:53:07.792Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -33,11 +38,6 @@
   <url>
     <loc>https://www.chatmakky.com/connect-ai-assistants/</loc>
     <lastmod>2026-12-08T17:35:08.364Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/blog/</loc>
-    <lastmod>2026-12-08T17:30:09.416Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
