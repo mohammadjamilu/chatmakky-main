@@ -1553,4 +1553,11 @@ body.theme-light .cm-cform-err{color:#B3261E}
 .cm-cx-demo p{color:var(--muted);font-size:.9rem;line-height:1.55;margin:0 0 13px}
 .cm-cx-demo a{display:inline-flex;align-items:center;gap:8px;background:#FECA3C;color:#23235C;font-weight:800;font-size:.9rem;padding:10px 16px;border-radius:11px;text-decoration:none}
 .cm-cx-demo a:hover{filter:brightness(1.05)}
+.cm-cx-grid{align-items:stretch}
+.cm-cx-side .cm-cx-card:last-child{flex:1}
+.cm-cx-grid>.cm-cx-card{display:flex;flex-direction:column}
+.cm-cx-grid>.cm-cx-card form{display:flex;flex-direction:column;flex:1}
+.cm-cx-grid>.cm-cx-card .cm-cform-btn{margin-top:auto}
+.cm-cx-demo{padding:18px 22px}
+
 @media (max-width:860px){.cm-cx-grid{grid-template-columns:1fr}.cm-cx-row{grid-template-columns:1fr}}
