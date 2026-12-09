@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/full-service-us/</loc>
+    <lastmod>2026-12-09T07:54:02.647Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/full-service-uk/</loc>
     <lastmod>2026-12-09T07:53:49.413Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -163,11 +168,6 @@
   <url>
     <loc>https://www.chatmakky.com/full-service-ireland/</loc>
     <lastmod>2026-12-08T14:22:34.189Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/full-service-us/</loc>
-    <lastmod>2026-12-08T14:22:12.306Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
