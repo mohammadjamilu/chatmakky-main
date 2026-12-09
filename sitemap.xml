@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/blog/mcp-for-small-business/</loc>
+    <lastmod>2026-12-09T15:32:27.425Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/blog/mcp-server-for-appointment-booking/</loc>
     <lastmod>2026-12-09T15:31:29.501Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -333,11 +338,6 @@
   <url>
     <loc>https://www.chatmakky.com/blog/connect-grok-to-whatsapp/</loc>
     <lastmod>2026-12-08T08:50:45.738Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/blog/mcp-for-small-business/</loc>
-    <lastmod>2026-12-08T08:50:32.667Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
