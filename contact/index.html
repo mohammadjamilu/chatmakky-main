@@ -782,6 +782,7 @@ body:not(.theme-light){--primary-light:#9D97FF!important;--secondary-light:#C77D
       <p style="color:var(--muted);line-height:1.6;margin:0">Send a short message. We usually reply within a few hours, day or night.</p>
     </div>
     <div class="cm-cx-grid">
+      <div class="cm-cx-side">
       <aside class="cm-cx-card">
         <div class="cm-cx-lab">Email</div>
         <a class="cm-cx-mail" href="mailto:support@chatmakky.com">support@chatmakky.com</a>
@@ -796,13 +797,20 @@ body:not(.theme-light){--primary-light:#9D97FF!important;--secondary-light:#C77D
           <li><i class="fa-solid fa-check"></i><span>Help with your account</span></li>
         </ul>
       </aside>
+      <div class="cm-cx-card cm-cx-demo">
+        <div class="cm-cx-lab">Want it done for you?</div>
+        <h3>See it live on your business</h3>
+        <p>Book a free demo. We show you ChatMakky answering your own customers, and set everything up for you if you like it.</p>
+        <a href="https://app.chatmakky.com/book/chatmakky-talk" target="_blank" rel="noopener">Book a free demo <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      </div>
       <div class="cm-cx-card">
         <h2 style="font-size:1.28rem;margin:0 0 4px">Send us a message</h2>
         <p style="color:var(--muted);font-size:.92rem;margin:0 0 14px">Give your email or your mobile number, whichever you prefer.</p>
         <form id="cm-contact-form" action="https://app.chatmakky.com/api/public/forms/4f9zonu4/submit" method="post">
           <div class="cm-cx-row">
-            <div class="cm-f"><label for="cm-f-email">Email</label><input id="cm-f-email" type="email" name="email" placeholder="you@company.com" autocomplete="email"></div>
-            <div class="cm-f"><label for="cm-f-phone">Mobile / WhatsApp</label><input id="cm-f-phone" type="tel" name="phone" placeholder="+880 1XXX-XXXXXX" autocomplete="tel"></div>
+            <div class="cm-f"><label for="cm-f-email">Email</label><input id="cm-f-email" type="email" name="email" placeholder="Your email address" autocomplete="email"></div>
+            <div class="cm-f"><label for="cm-f-phone">Mobile / WhatsApp</label><input id="cm-f-phone" type="tel" name="phone" placeholder="+44 7XXX XXXXXX" autocomplete="tel"></div>
           </div>
           <div class="cm-f"><label for="cm-f-message">What would you like to say? <span class="req">*</span></label><textarea id="cm-f-message" name="message" placeholder="Write your message..." required></textarea></div>
           <p class="cm-cform-err" id="cm-cform-err" style="display:none"></p>
