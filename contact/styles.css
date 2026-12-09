@@ -1547,4 +1547,10 @@ body.theme-light .cm-cform-err{color:#B3261E}
 .cm-cform-done i{font-size:2rem;color:#3DDC97}
 .cm-cform-done p{color:var(--text);line-height:1.6}
 .cm-cform-phone-note{font-size:.86rem;color:var(--muted)!important}
+
+.cm-cx-side{display:flex;flex-direction:column;gap:18px}
+.cm-cx-demo h3{font-size:1.02rem;margin:0 0 5px}
+.cm-cx-demo p{color:var(--muted);font-size:.9rem;line-height:1.55;margin:0 0 13px}
+.cm-cx-demo a{display:inline-flex;align-items:center;gap:8px;background:#FECA3C;color:#23235C;font-weight:800;font-size:.9rem;padding:10px 16px;border-radius:11px;text-decoration:none}
+.cm-cx-demo a:hover{filter:brightness(1.05)}
 @media (max-width:860px){.cm-cx-grid{grid-template-columns:1fr}.cm-cx-row{grid-template-columns:1fr}}
