@@ -1559,5 +1559,9 @@ body.theme-light .cm-cform-err{color:#B3261E}
 .cm-cx-grid>.cm-cx-card form{display:flex;flex-direction:column;flex:1}
 .cm-cx-grid>.cm-cx-card .cm-cform-btn{margin-top:auto}
 .cm-cx-demo{padding:18px 22px}
+.cm-cx-grid>.cm-cx-card form .cm-f{flex:0 0 auto}
+.cm-cx-grid>.cm-cx-card form .cm-f:last-of-type{flex:1 1 auto;display:flex;flex-direction:column}
+.cm-cx-grid>.cm-cx-card form .cm-f:last-of-type textarea{flex:1}
+
 
 @media (max-width:860px){.cm-cx-grid{grid-template-columns:1fr}.cm-cx-row{grid-template-columns:1fr}}
