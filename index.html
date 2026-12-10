@@ -1142,6 +1142,10 @@ body:not(.theme-light){--primary-light:#9D97FF!important;--secondary-light:#C77D
 #mobile-menu .mm-close{top:16px!important;right:16px!important;width:38px!important;height:38px!important;z-index:5}
 body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
 </style>
+<style id="cm-price-nightfix">
+.price-trial,.pc-tr{color:#F0C75E!important}
+body.theme-light .price-trial,body.theme-light .pc-tr{color:#B97E00!important}
+</style>
 </header>
 <div id="mobile-menu" class="mobile-menu-overlay" aria-hidden="true">
   <button class="mm-close" aria-label="Close menu">✕</button>
@@ -2571,6 +2575,4 @@ document.addEventListener('click',function(e){var t=(e.target&&e.target.closest)
 /* hero lead rotator */
 (function(){var box=document.getElementById('cm-rotator');if(!box)return;var items=box.querySelectorAll('.cm-rot-item');if(items.length<2)return;if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var i=0;function hide(el){el.style.opacity='0';el.style.transform='translateY(-16px) scale(.98)';el.style.filter='blur(5px)';el.style.pointerEvents='none';}function show(el){el.style.transform='translateY(18px) scale(.98)';el.style.opacity='0';el.style.filter='blur(5px)';void el.offsetWidth;el.style.opacity='1';el.style.transform='none';el.style.filter='blur(0px)';el.style.pointerEvents='auto';}setInterval(function(){var cur=items[i];i=(i+1)%items.length;hide(cur);setTimeout(function(){show(items[i]);},280);},3000);})();
 </script>
-<div style="text-align:center;padding:16px 0 24px;">
-<a href="https://serverdex.io/server/io-github-mohammadjamilu-chatmakky?utm_source=badge"><img src="https://serverdex.io/brand/badge.svg" alt="ChatMakky - listed on Serverdex" width="123" height="40" loading="lazy"></a>
-</div></body></html>
+</body></html>
