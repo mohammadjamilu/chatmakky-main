@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/</loc>
+    <lastmod>2026-12-11T18:05:14.401Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/connect-ai-assistants/</loc>
     <lastmod>2026-12-11T18:04:57.741Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -58,11 +63,6 @@
   <url>
     <loc>https://www.chatmakky.com/blog/best-whatsapp-mcp-servers/</loc>
     <lastmod>2026-12-11T17:38:46.110Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/</loc>
-    <lastmod>2026-12-11T17:38:02.114Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
