@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/blog/meta-whatsapp-mcp/</loc>
+    <lastmod>2026-12-11T17:35:03.502Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/blog/</loc>
     <lastmod>2026-12-11T15:53:03.341Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -163,11 +168,6 @@
   <url>
     <loc>https://www.chatmakky.com/blog/mcp-server-for-appointment-booking/</loc>
     <lastmod>2026-12-09T15:31:29.501Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/blog/meta-whatsapp-mcp/</loc>
-    <lastmod>2026-12-09T15:30:26.487Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
