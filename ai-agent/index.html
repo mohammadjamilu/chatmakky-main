@@ -1404,7 +1404,21 @@ if('IntersectionObserver' in window){var once=false;new IntersectionObserver(fun
 
 
   <!-- CTA -->
-  <section class="section" id="get-started" style="padding-top:0;" data-section="cta">
+  <section class="section section-alt" id="faq" data-section="faq">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">FAQ</div>
+        <h2>Questions, answered simply</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>What happens if the agent doesn't know the answer?</summary>
+          <p>It should not guess. The agent can tell the customer it will check, and hand the conversation to your team in the same inbox with the full chat history. You add the correct answer once, and the agent uses it from then on. Your team can also jump into any chat at any time, even when the agent knows the answer.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+<section class="section" id="get-started" style="padding-top:0;" data-section="cta">
   
   <div class="wrap">
     <div class="cta-card">
@@ -1923,4 +1937,5 @@ refresh();
 <script>
 document.addEventListener('click',function(e){var t=(e.target&&e.target.closest)?e.target.closest('.mm-fs-toggle'):null;if(!t){return;}e.preventDefault();var s=t.nextElementSibling;if(s&&s.classList.contains('mm-sub')){s.style.display=(s.style.display==='block')?'none':'block';}});
 </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What happens if the agent doesn't know the answer?", "acceptedAnswer": {"@type": "Answer", "text": "It should not guess. The agent can tell the customer it will check, and hand the conversation to your team in the same inbox with the full chat history. You add the correct answer once, and the agent uses it from then on. Your team can also jump into any chat at any time, even when the agent knows the answer."}}]}</script>
 </body></html>
