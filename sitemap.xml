@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/blog/connect-chatgpt-claude-to-whatsapp/</loc>
+    <lastmod>2026-12-11T17:39:00.996Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/blog/best-whatsapp-mcp-servers/</loc>
     <lastmod>2026-12-11T17:38:46.110Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -178,11 +183,6 @@
   <url>
     <loc>https://www.chatmakky.com/blog/mcp-server-for-appointment-booking/</loc>
     <lastmod>2026-12-09T15:31:29.501Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/blog/connect-chatgpt-claude-to-whatsapp/</loc>
-    <lastmod>2026-12-09T15:28:25.348Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
