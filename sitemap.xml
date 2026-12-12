@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/blog/</loc>
+    <lastmod>2026-12-12T10:23:52.978Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/blog/manychat-pricing-real-bill/</loc>
     <lastmod>2026-12-12T10:22:58.980Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -83,11 +88,6 @@
   <url>
     <loc>https://www.chatmakky.com/blog/meta-whatsapp-mcp/</loc>
     <lastmod>2026-12-11T17:35:03.502Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/blog/</loc>
-    <lastmod>2026-12-11T15:53:03.341Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
