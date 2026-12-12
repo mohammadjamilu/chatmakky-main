@@ -2607,3 +2607,5 @@ header .nav-item{padding:10px 8px}
 #fr-rail .d.cur{background:#5CE1E6;border-color:#5CE1E6;box-shadow:0 0 0 4px rgba(92,225,230,.18),0 0 14px rgba(92,225,230,.75);transform:scale(1.25)}
 #features .feature-card.fr-on{border-color:rgba(110,104,255,.6);box-shadow:0 0 0 1px rgba(110,104,255,.16),0 12px 32px rgba(70,64,224,.14)}
 @media (prefers-reduced-motion:reduce){#fr-rail,#fr-rail .d{transition:none}}
+
+.cm-sub h1{font-size:clamp(34px,5.6vw,64px);line-height:1.05;letter-spacing:-.03em;font-weight:800;margin:0 0 18px;color:#fff}
