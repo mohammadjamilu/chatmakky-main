@@ -1098,7 +1098,9 @@ body.theme-light .cm4-card{background:linear-gradient(180deg,#ffffff,#fdfaf2);bo
 .cm4-anchor{width:100%;box-sizing:border-box;}
 .cm4-bar-row{grid-template-columns:1fr 96px;grid-template-rows:auto auto;gap:6px 12px;}
 .cm4-bar-label{grid-column:1/3;text-align:left;}
-.cm4-table{font-size:.9rem;min-width:540px;}
+.cm4-table{font-size:.82rem;min-width:0;}
+.cm4-win{white-space:normal;}
+.cm4-tick{display:none;}
 .cm4-table th,.cm4-table td{padding:10px 12px;}
 }
 
@@ -1332,14 +1334,14 @@ body.theme-light .cm4-card{background:linear-gradient(180deg,#ffffff,#fdfaf2);bo
       <div class="cm4-top">
         <div class="cm4-anchor">
           <span class="cm4-anchor-label">Your tools today</span>
-          <span class="cm4-anchor-price" id="cm4-sep-price">$234<small>/mo</small></span>
-          <span class="cm4-anchor-note" id="cm4-sep-note">9 tools ticked below</span>
+          <span class="cm4-anchor-price" id="cm4-sep-price">$469<small>/mo</small></span>
+          <span class="cm4-anchor-note" id="cm4-sep-note">17 tools ticked below</span>
         </div>
         <div class="cm4-vs">vs</div>
         <div class="cm4-anchor cm4-anchor-win">
           <span class="cm4-anchor-label">ChatMakky</span>
           <span class="cm4-anchor-price" id="cm4-price">$24<small>/mo</small></span>
-          <span class="cm4-anchor-note" id="cm4-save">Save $210/mo · $2,520 a year</span>
+          <span class="cm4-anchor-note" id="cm4-save">Save $445/mo · $5,340 a year</span>
           <span class="cm4-outcome" id="cm4-outcome">Advanced: run your whole inbox, booking and shop</span>
           <div class="cm4-toggle" role="group" aria-label="Choose ChatMakky plan">
             <button type="button" class="cm4-plan" data-price="12" data-outcome="Basic: start replying instantly, day and night">Basic $12</button>
@@ -1350,8 +1352,8 @@ body.theme-light .cm4-card{background:linear-gradient(180deg,#ffffff,#fdfaf2);bo
       </div>
 
       <div class="cm4-bars" role="img" aria-label="Monthly cost bars comparing your ticked tools with ChatMakky">
-        <div class="cm4-bar-row"><span class="cm4-bar-label">Your tools today</span><span class="cm4-track"><span class="cm4-bar cm4-bar-sep" id="cm4-bar-sep" style="--w:100%"></span></span><span class="cm4-bar-price" id="cm4-bar-sep-price">$234</span></div>
-        <div class="cm4-bar-row"><span class="cm4-bar-label"><strong>ChatMakky</strong></span><span class="cm4-track"><span class="cm4-bar cm4-bar-win" id="cm4-bar-win" style="--w:10.3%"></span></span><span class="cm4-bar-price" id="cm4-bar-win-price"><strong>$24</strong></span></div>
+        <div class="cm4-bar-row"><span class="cm4-bar-label">Your tools today</span><span class="cm4-track"><span class="cm4-bar cm4-bar-sep" id="cm4-bar-sep" style="--w:100%"></span></span><span class="cm4-bar-price" id="cm4-bar-sep-price">$469</span></div>
+        <div class="cm4-bar-row"><span class="cm4-bar-label"><strong>ChatMakky</strong></span><span class="cm4-track"><span class="cm4-bar cm4-bar-win" id="cm4-bar-win" style="--w:5.1%"></span></span><span class="cm4-bar-price" id="cm4-bar-win-price"><strong>$24</strong></span></div>
       </div>
 
       <p class="cm4-honest"><strong>Honest maths:</strong> Meta WhatsApp fees and your own AI key are extra, same as everywhere. You pay Meta and your AI provider direct, no ChatMakky markup. Everything else is in the one bill. No credits. No per-contact charge.</p>
@@ -1365,25 +1367,25 @@ body.theme-light .cm4-card{background:linear-gradient(180deg,#ffffff,#fdfaf2);bo
           <tr class="cm4-group"><td colspan="3">Reply and sell</td></tr>
           <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="17" checked> Chat + comment agent</label></td><td>ManyChat <b>$17</b> <span>· no WhatsApp</span></td><td class="cm4-win"><span class="cm4-tick">✓</span> 10 channels</td></tr>
           <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="69" checked> WhatsApp inbox</label></td><td>Wati <b>$69</b> <span>· 3 users max</span></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
-          <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="45"> WhatsApp broadcast</label></td><td>AiSensy <b>$45</b> <span>· AI is an add-on</span></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
-          <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="45"> Website live chat</label></td><td>Crisp <b>$45</b></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
+          <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="45" checked> WhatsApp broadcast</label></td><td>AiSensy <b>$45</b> <span>· AI is an add-on</span></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
+          <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="45" checked> Website live chat</label></td><td>Crisp <b>$45</b></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
           <tr class="cm4-group"><td colspan="3">Market and follow up</td></tr>
           <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="13" checked> Email marketing</label></td><td>Mailchimp <b>$13</b> <span>· 500 contacts</span></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
           <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="18" checked> Social scheduling</label></td><td>Buffer <b>$18</b> <span>· 3 channels</span></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
-          <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="39"> Forms</label></td><td>Typeform <b>$39</b> <span>· 100 responses</span></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
-          <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="29.99"> Automation</label></td><td>Zapier <b>$29.99</b> <span>· 750 tasks</span></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
+          <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="39" checked> Forms</label></td><td>Typeform <b>$39</b> <span>· 100 responses</span></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
+          <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="29.99" checked> Automation</label></td><td>Zapier <b>$29.99</b> <span>· 750 tasks</span></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
           <tr class="cm4-group"><td colspan="3">Sell online and book</td></tr>
           <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="24" checked> Website builder</label></td><td>Wix <b>$24</b> <span>· no payments</span></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
           <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="39" checked> Online shop</label></td><td>Shopify <b>$39</b></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
           <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="12" checked> Booking</label></td><td>Calendly <b>$12</b> <span>per seat</span></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
           <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="24" checked> CRM</label></td><td>Pipedrive <b>$24</b> <span>per seat</span></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
-          <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="39.50"> Wallet passes</label></td><td>PassKit <b>$39.50</b></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
+          <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="39.50" checked> Wallet passes</label></td><td>PassKit <b>$39.50</b></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
           <tr class="cm4-group"><td colspan="3">Create</td></tr>
           <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="18" checked> Design + AI pictures</label></td><td>Canva Pro <b>$18</b> <span>per person</span></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
-          <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="29"> AI avatar video</label></td><td>HeyGen <b>$29</b></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
-          <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="19.99"> AI video editing</label></td><td>CapCut Pro <b>$19.99</b></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
-          <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="0"> Voice phone agent</label></td><td>Retell <b>$0.07-0.44/min</b></td><td class="cm4-win"><span class="cm4-tick">✓</span> Usage applies</td></tr>
-          <tr class="cm4-total"><td><strong>Monthly total</strong></td><td><strong id="cm4-total-sep">$234/mo</strong></td><td class="cm4-win"><strong id="cm4-total-win">$24/mo</strong></td></tr>
+          <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="29" checked> AI avatar video</label></td><td>HeyGen <b>$29</b></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
+          <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="19.99" checked> AI video editing</label></td><td>CapCut Pro <b>$19.99</b></td><td class="cm4-win"><span class="cm4-tick">✓</span> Included</td></tr>
+          <tr><td><label class="cm4-tickrow"><input type="checkbox" class="cm4-tool" data-price="0" checked> Voice phone agent</label></td><td>Retell <b>$0.07-0.44/min</b></td><td class="cm4-win"><span class="cm4-tick">✓</span> Usage applies</td></tr>
+          <tr class="cm4-total"><td><strong>Monthly total</strong></td><td><strong id="cm4-total-sep">$469/mo</strong></td><td class="cm4-win"><strong id="cm4-total-win">$24/mo</strong></td></tr>
         </tbody>
       </table>
       </div>
@@ -1434,6 +1436,14 @@ body.theme-light .cm4-card{background:linear-gradient(180deg,#ffffff,#fdfaf2);bo
       totalWin.textContent=fmt(plan)+'/mo';
     }
     tools.forEach(function(t){t.addEventListener('change',update);});
+    document.querySelectorAll('.cm4-table tbody tr').forEach(function(row){
+      var box=row.querySelector('.cm4-tool');
+      if(!box)return;
+      row.style.cursor='pointer';
+      row.addEventListener('click',function(e){
+        if(e.target!==box){box.checked=!box.checked;update();}
+      });
+    });
     plans.forEach(function(b){b.addEventListener('click',function(){
       plans.forEach(function(x){x.classList.remove('cm4-plan-on');});
       b.classList.add('cm4-plan-on');
