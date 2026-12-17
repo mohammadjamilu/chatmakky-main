@@ -1460,7 +1460,8 @@ body.theme-light .cm4-card{background:linear-gradient(180deg,#ffffff,#fdfaf2);bo
       if(!box)return;
       row.style.cursor='pointer';
       row.addEventListener('click',function(e){
-        if(e.target!==box){box.checked=!box.checked;update();}
+        if(e.target===box||e.target.closest('.cm4-tickrow'))return;
+        box.checked=!box.checked;update();
       });
     });
     plans.forEach(function(b){b.addEventListener('click',function(){
