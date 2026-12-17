@@ -994,6 +994,11 @@ body.theme-light .ed-fig img{box-shadow:0 14px 34px rgba(70,64,224,0.14)}
 #mobile-menu .mm-close{top:16px!important;right:16px!important;width:38px!important;height:38px!important;z-index:5}
 body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
 </style>
+<style id="cm-header-lock">
+html,body{overflow-x:clip;}
+@supports not (overflow:clip){html{overflow-x:visible;}body{overflow-x:hidden;}}
+#hl-bar{display:none!important}
+</style>
 </header>
 <div id="mobile-menu" class="mobile-menu-overlay" aria-hidden="true">
   <button class="mm-close" aria-label="Close menu">✕</button>
