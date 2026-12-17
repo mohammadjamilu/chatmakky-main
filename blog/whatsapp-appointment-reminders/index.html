@@ -949,6 +949,11 @@ body.theme-light h2{border-left-color:#D99A00!important}
 .cta-box a{color:#FECA3C!important}
 body.theme-light .cta-box a{color:var(--primary-light)!important}
 </style>
+<style id="cm-header-lock">
+html,body{overflow-x:clip;}
+@supports not (overflow:clip){html{overflow-x:visible;}body{overflow-x:hidden;}}
+#hl-bar{display:none!important}
+</style>
 </header>
 <div id="mobile-menu" class="mobile-menu-overlay" aria-hidden="true">
   <button class="mm-close" aria-label="Close menu">✕</button>
