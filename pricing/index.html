@@ -1440,6 +1440,8 @@ body.theme-light .cm4-card{background:linear-gradient(180deg,#ffffff,#fdfaf2);bo
       plan=parseInt(b.getAttribute('data-price'),10);
       outcome.textContent=b.getAttribute('data-outcome');
       update();
+      var cur=document.querySelector('.cm4-contacts.cm4-plan-on');
+      if(cur){growLine.innerHTML='At <strong>'+cur.getAttribute('data-label')+' contacts</strong>: respond.io Growth <strong>'+cur.getAttribute('data-respond')+'/mo</strong> · ManyChat <strong>'+cur.getAttribute('data-many')+'</strong> · ChatMakky <strong>'+fmt(plan)+' flat, unlimited</strong>.';}
     });});
     contacts.forEach(function(b){b.addEventListener('click',function(){
       contacts.forEach(function(x){x.classList.remove('cm4-plan-on');});
