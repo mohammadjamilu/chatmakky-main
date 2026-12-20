@@ -751,7 +751,7 @@ body.theme-light #email-marketing .em-chip .em-txt strong,body.theme-light #emai
 </script>
 <link rel="stylesheet" href="styles.css">
 </head><body id="top">
-<header data-section="header">
+<header data-section="header"><style id="cm-mobile-overflow-fix">html,body{overflow-x:hidden!important;max-width:100%!important}.post img,article img,main img{max-width:100%!important;height:auto}.table-scroll{overflow-x:auto!important;-webkit-overflow-scrolling:touch;max-width:100%!important}.table-scroll table{min-width:560px}p,li,h1,h2,h3,td,th{overflow-wrap:break-word}</style>
 <style id="cm-country-dd">
 header .nav-dd{position:relative;display:inline-flex}
 header .nav-dd-caret{font-size:.72em;margin-left:2px}
@@ -1180,13 +1180,13 @@ html,body{overflow-x:clip;}
 <p>Meta changed the colour. The verified badge on WhatsApp is now a <b>blue checkmark</b>, the same as Facebook and Instagram. People still call it the green tick, and businesses that had the badge keep their verified status. What did not change is what the badge means: Meta has checked this business, and the name you see is the real business, not a copycat.</p>
 
 <h2>Two routes to the badge</h2>
-<table>
+<div class="table-scroll"><table>
 <tr><th></th><th>Official Business Account</th><th>Meta Verified</th></tr>
 <tr><td><b>For which number</b></td><td>A number on the official WhatsApp Business API</td><td>A number on the free WhatsApp Business app, where Meta offers it</td></tr>
 <tr><td><b>Cost</b></td><td>Free to request. You only pay normal message fees.</td><td>A paid monthly subscription, from about $14.99 per number</td></tr>
 <tr><td><b>Where you apply</b></td><td>WhatsApp Manager, or through your API provider</td><td>Inside the app: Tools, then Meta Verified</td></tr>
 <tr><td><b>Main condition</b></td><td>A verified business, 30 days on the API, and a brand Meta can check</td><td>Identity checks and an active, well behaved account</td></tr>
-</table>
+</table></div>
 <p>If your number runs on the API, which is the setup any serious automation needs, the Official Business Account route is yours. That is the route this guide follows. If you are still on the free app, read our <a href="https://www.chatmakky.com/blog/whatsapp-business-api-setup-guide-uae/">WhatsApp Business API setup guide for the UAE</a> first.</p>
 <img src="https://app.chatmakky.com/objects/generated-images/1060/1795807116655-eb39b714d9ffca6d.jpg" alt="Business desk with a trade licence document and a laptop showing business verification" style="width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px;border:1px solid var(--line);margin:18px 0 10px;display:block">
 
@@ -1350,4 +1350,3 @@ document.addEventListener('click',function(e){var t=(e.target&&e.target.closest)
 </script>
 </body>
 </html>
-```
