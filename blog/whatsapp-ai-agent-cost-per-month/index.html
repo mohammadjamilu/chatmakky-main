@@ -752,7 +752,7 @@ body.theme-light #email-marketing .em-chip .em-txt strong,body.theme-light #emai
 </script>
 <link rel="stylesheet" href="styles.css">
 </head><body id="top">
-<header data-section="header">
+<header data-section="header"><style id="cm-mobile-overflow-fix">html,body{overflow-x:hidden!important;max-width:100%!important}.post img,article img,main img{max-width:100%!important;height:auto}.table-scroll{overflow-x:auto!important;-webkit-overflow-scrolling:touch;max-width:100%!important}.table-scroll table{min-width:560px}p,li,h1,h2,h3,td,th{overflow-wrap:break-word}</style>
 <style id="cm-country-dd">
 header .nav-dd{position:relative;display:inline-flex}
 header .nav-dd-caret{font-size:.72em;margin-left:2px}
@@ -1202,25 +1202,25 @@ html,body{overflow-x:clip;}
 <h2>What does 1,000 chats cost on your own AI key?</h2>
 <p><b>About $1.65 per 1,000 chats on a small model, estimated, and about $16.50 on a mid model.</b> Here is the maths in the open, because no vendor publishes it. A typical customer chat in a salon, clinic or shop runs about 6 customer messages: a question, a follow-up, a price check, a booking, a thank you. For each reply, the model re-reads your business information, your price list and the chat so far. Across the whole chat that adds up to roughly 12,000 input tokens read and about 900 output tokens written. Treat those as planning assumptions, not a promise: your real chats will sit either side of them.</p>
 <p>So 1,000 chats use about 12 million input tokens and 0.9 million output tokens. Multiply by each model's published price, checked December 2026:</p>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Model</th><th>Input price per 1M tokens</th><th>Output price per 1M tokens</th><th>Estimated cost per 1,000 chats</th></tr>
 <tr><td>OpenAI GPT-6 Luna (small)</td><td>$0.10</td><td>$0.50</td><td>12 x $0.10 + 0.9 x $0.50 = $1.65</td></tr>
 <tr><td>Anthropic Claude Haiku 5.5 (small)</td><td>$0.10</td><td>$0.50</td><td>12 x $0.10 + 0.9 x $0.50 = $1.65</td></tr>
 <tr><td>OpenAI GPT-6.1 Terra (mid)</td><td>$1.00</td><td>$5.00</td><td>12 x $1.00 + 0.9 x $5.00 = $16.50</td></tr>
 <tr><td>Anthropic Claude Sonnet 5.5 (mid)</td><td>$2.00</td><td>$10.00</td><td>12 x $2.00 + 0.9 x $10.00 = $33.00</td></tr>
-</table>
+</table></div>
 <p>Two things stand out. First, the small models from both OpenAI and Anthropic land at exactly the same price, and that price is tiny: under two dollars for a thousand customer conversations. Second, model choice is a ten to twenty times lever. The same 1,000 chats cost $1.65 or $33 depending only on which model you point the agent at. For answering opening hours, prices, stock and booking questions in the customer's language, a small model is usually plenty. Mid models earn their money on long, tangled conversations, not on "do you have a slot on Saturday".</p>
 <p>The range around the estimate matters too. A light chat, 3 short messages and a short price list, might use half the tokens: about $0.83 per 1,000 chats on a small model. A heavy chat, a big catalogue, long explanations, many turns, might use double: about $3.30 per 1,000. Even the heavy end is small money. What actually makes AI bills grow is covered below: premium models, huge business documents pasted into every reply, and agents left chatting in circles instead of handing over to a human.</p>
 <img src="https://app.chatmakky.com/objects/generated-images/1060/1797070905241-6870f71729958f9c.jpg" alt="A business owner with a calculator and notebook adding up WhatsApp AI agent cost per month beside her phone" style="width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px;border:1px solid var(--line);margin:18px 0 10px;display:block">
 
 <h2>What does a WhatsApp AI agent cost a salon, a clinic and a store?</h2>
 <p><b>A salon with 600 chats a month pays about $24 platform plus $0.99 AI plus Meta fees; a clinic with 1,000 chats pays $24 plus $1.65 plus Meta fees; a store with 2,500 chats pays $24 plus $4.13 plus Meta fees.</b> The table works the same three businesses in the UAE, UK and US. Assumptions, stated plainly: ChatMakky Advanced at $24 a month, a small AI model on your own key at the $1.65 per 1,000 chats estimate, 5 agent replies per chat, service messages only, first 1,000 service messages free each month. Marketing broadcasts are extra and priced by Meta's marketing rate.</p>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Business</th><th>Chats a month</th><th>Platform</th><th>AI usage, estimated</th><th>Meta fees, UAE</th><th>Meta fees, UK</th><th>Meta fees, US</th></tr>
 <tr><td>Salon</td><td>600</td><td>$24</td><td>$0.99</td><td>AED 115.20</td><td>£31.80</td><td>$6.80</td></tr>
 <tr><td>Clinic</td><td>1,000</td><td>$24</td><td>$1.65</td><td>AED 230.40</td><td>£63.60</td><td>$13.60</td></tr>
 <tr><td>Online store</td><td>2,500</td><td>$24</td><td>$4.13</td><td>AED 662.40</td><td>£182.85</td><td>$39.10</td></tr>
-</table>
+</table></div>
 <p>Read the clinic row as a worked example. One thousand chats at 5 replies each is 5,000 service messages. The first 1,000 are free, so 4,000 are charged. In the UAE that is 4,000 x AED 0.0576, which is AED 230.40. In the UK, 4,000 x £0.0159 is £63.60. In the US, 4,000 x $0.0034 is $13.60. Add the $24 platform fee and about $1.65 of AI usage, and the whole agent, answering every patient instantly in their own language, costs less than one missed appointment in most clinics. Reminder messages that cut no-shows are utility templates at the same service rate in these countries, priced in our <a href="https://www.chatmakky.com/blog/whatsapp-appointment-reminders/">WhatsApp appointment reminders</a> guide.</p>
 <p>Notice which line moves and which does not. The platform fee is flat whether you have 600 chats or 2,500. The AI line grows slowly and stays in single dollars. Meta's line is the one that scales with volume and country, and it is the same bill with every provider, because Meta sets it. When a vendor quotes you one clean number for everything, one of these three lines is being hidden or metered. Ask which.</p>
 
