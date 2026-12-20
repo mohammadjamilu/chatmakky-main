@@ -328,7 +328,7 @@
 </script>
 <link rel="stylesheet" href="styles.css">
 </head><body id="top">
-<header data-section="header">
+<header data-section="header"><style id="cm-mobile-overflow-fix">html,body{overflow-x:hidden!important;max-width:100%!important}.post img,article img,main img{max-width:100%!important;height:auto}.table-scroll{overflow-x:auto!important;-webkit-overflow-scrolling:touch;max-width:100%!important}.table-scroll table{min-width:560px}p,li,h1,h2,h3,td,th{overflow-wrap:break-word}</style>
 <style id="cm-country-dd">
 header .nav-dd{position:relative;display:inline-flex}
 header .nav-dd-caret{font-size:.72em;margin-left:2px}
@@ -775,7 +775,7 @@ body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
 
 <h2>What can third-party ManyChat MCP wrappers do?</h2>
 <p><b>A third-party wrapper can look up contacts, add tags, set custom fields, list flows and start an existing flow for one contact. It cannot build or change an automation.</b> Hosted connector platforms and community projects wrap ManyChat's public API and expose it as MCP tools your assistant can call. One current listing describes about 22 tools. The shape is the same everywhere, because the ceiling is the API itself, which ManyChat labels beta in its own documentation.</p>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Job you ask Claude to do</th><th>Through a ManyChat MCP wrapper</th><th>Why</th></tr>
 <tr><td>Find a contact and read tags and fields</td><td>Yes</td><td>The API reads contacts by name, email, phone or custom field</td></tr>
 <tr><td>Add a tag or update a custom field</td><td>Yes</td><td>Tag and field operations are in the API</td></tr>
@@ -786,7 +786,7 @@ body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
 <tr><td>Set a keyword or comment-to-DM trigger</td><td>No</td><td>Triggers are built only in ManyChat's builder</td></tr>
 <tr><td>Read and summarise your whole inbox</td><td>No</td><td>The API works contact by contact, with no inbox read</td></tr>
 <tr><td>Broadcast to a segment by asking</td><td>Not as one action</td><td>Sending is per contact, inside rate limits</td></tr>
-</table>
+</table></div>
 <p>Read that table as a boundary, not a criticism. If your flows are built and you want Claude to tag leads, update fields and trigger a flow for a named contact, a wrapper does that job. If you want Claude to build this week's comment-to-DM campaign, fix a broken keyword or summarise 200 unread chats, the wrapper hits the API ceiling and stops. The automation itself still lives in ManyChat's builder, clicked together by hand.</p>
 <p>Two practical warnings before you connect one. First, the plan gate. API access is a paid feature, and the tier is genuinely unclear in public sources: a ManyChat community moderator said in April 2026 that API access runs from Pro to Advanced, current connector listings say Pro or higher, and ManyChat's help centre plan chooser lists API access under Advanced. Pro is $39 a month on monthly billing and Advanced is $199, so check your own account before you budget. Our <a href="https://www.chatmakky.com/blog/manychat-pricing-real-bill/">ManyChat pricing real bill</a> guide prices those tiers in full. Second, trust. A wrapper needs your API key, which carries your customer list and your sending ability. With a hosted platform you trust that company. With an unknown community project, you trust code nobody accountable maintains, and if it breaks before a campaign there is no support line. That risk may be worth it for an experiment. Price it honestly before it runs a launch.</p>
 <img src="https://app.chatmakky.com/objects/generated-images/1060/1797267729563-2479f3b49950474a.jpg" alt="Owner typing an MCP prompt on a laptop with a notebook list beside him, the daily routine a ManyChat MCP wrapper cannot fully run" style="width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px;border:1px solid var(--line);margin:18px 0 10px;display:block">
@@ -809,7 +809,7 @@ body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
 
 <h2>ManyChat MCP vs ChatMakky MCP: side by side</h2>
 <p><b>ManyChat MCP today means a third-party wrapper on a beta API with contact-level tools. ChatMakky MCP is built in, with 100 tools and approval before anything sends.</b> The fair comparison, checked December 2026:</p>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Question</th><th>ManyChat</th><th>ChatMakky</th></tr>
 <tr><td>Official MCP server</td><td>None announced or documented</td><td>Built in, 100 tools</td></tr>
 <tr><td>How Claude connects</td><td>Third-party wrapper plus your API key</td><td>Direct connection to Claude, ChatGPT or Grok</td></tr>
@@ -820,7 +820,7 @@ body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
 <tr><td>Channels the assistant can run</td><td>Contacts across Instagram, Messenger, WhatsApp and Telegram, one contact at a time</td><td>WhatsApp, Facebook, Instagram, Telegram, TikTok, website chat, plus shop, CRM and voice</td></tr>
 <tr><td>AI payment</td><td>ManyChat AI included from Pro up; wrapper use needs your own assistant account</td><td>Bring your own AI key for agent replies</td></tr>
 <tr><td>Support if it breaks</td><td>ManyChat supports ManyChat, not the wrapper</td><td>One platform, one support line</td></tr>
-</table>
+</table></div>
 <p>The concessions, because they decide real purchases. ManyChat's Instagram automation is deeper than most: comment triggers, story replies and DM flows are its home ground, its AI is included from Pro up so there is no separate usage bill, and the free plan is a genuine test. If Instagram comment-to-DM is your whole business, your flows work, and you never want to ask an assistant to run anything, stay. You are not missing a feature you use. ChatMakky fits the owner who wants the assistant in charge of the day: WhatsApp first or every channel at once, a flat bill while the list grows, and broadcasts, booking, shop and CRM under the same 100 tools. The full platform comparison is on our <a href="https://www.chatmakky.com/manychat-alternative/">ManyChat alternative</a> page, and plan details are on the <a href="https://www.chatmakky.com/pricing/">pricing page</a>.</p>
 <p>Want to see assistant control working on your own accounts first? <a href="https://app.chatmakky.com/book/chatmakky-talk">Book a free live demo</a> and we will show Claude or ChatGPT running a WhatsApp inbox through MCP, with your approval on each step, before you pay anything. If you would rather have the whole system set up for you, see <a href="https://www.chatmakky.com/full-service/">ChatMakky Full Service</a>.</p>
 <h2>How do you connect an MCP server in a few steps?</h2>
