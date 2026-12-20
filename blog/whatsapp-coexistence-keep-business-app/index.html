@@ -328,7 +328,7 @@
 </script>
 <link rel="stylesheet" href="styles.css">
 </head><body id="top">
-<header data-section="header">
+<header data-section="header"><style id="cm-mobile-overflow-fix">html,body{overflow-x:hidden!important;max-width:100%!important}.post img,article img,main img{max-width:100%!important;height:auto}.table-scroll{overflow-x:auto!important;-webkit-overflow-scrolling:touch;max-width:100%!important}.table-scroll table{min-width:560px}p,li,h1,h2,h3,td,th{overflow-wrap:break-word}</style>
 <style id="cm-country-dd">
 header .nav-dd{position:relative;display:inline-flex}
 header .nav-dd-caret{font-size:.72em;margin-left:2px}
@@ -772,7 +772,7 @@ body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
 
 <h2>How is coexistence different from the old way of connecting WhatsApp?</h2>
 <p><b>The old way forced a choice: keep the app, or move the number to the API and lose the app. Coexistence removes the choice.</b> Before coexistence, putting automation on your WhatsApp number meant registering that number on the Cloud API, which required deleting the WhatsApp account from the phone first. Your chat history on the phone was gone, calls and groups on that number stopped, and you could only answer from the provider's dashboard. Many owners refused, correctly, because the number was the business.</p>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Question</th><th>Old way: full API migration</th><th>Coexistence</th></tr>
 <tr><td>Same number customers know</td><td>Yes, if you migrate that number</td><td>Yes</td></tr>
 <tr><td>WhatsApp Business app on your phone</td><td>No, the app account is deleted</td><td>Yes, it keeps working</td></tr>
@@ -782,7 +782,7 @@ body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
 <tr><td>Broadcast lists in the app</td><td>Not applicable, no app</td><td>Disabled; use API template broadcasts</td></tr>
 <tr><td>Sending speed through the API</td><td>Full API throughput, grows with your tier</td><td>Fixed at 20 messages per second</td></tr>
 <tr><td>Depends on your phone staying active</td><td>No</td><td>Yes, about 14 days of inactivity can drop the connection</td></tr>
-</table>
+</table></div>
 <p>Neither column is better for everyone. A large operation sending template campaigns to hundreds of thousands of people wants the full API speed and no phone dependency. A shop, clinic, salon or agency whose number is printed everywhere and whose owner still answers chats personally wants coexistence. The last section of this guide helps you choose. First, how connecting actually works.</p>
 
 <h2>How does the QR connect work, step by step?</h2>
@@ -801,7 +801,7 @@ body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
 
 <h2>What stays, what changes, and what stops working?</h2>
 <p><b>Everyday messaging stays exactly as it was. Broadcast lists, disappearing messages, view once and live location switch off, and groups, calls and catalogue stay in the app only.</b> Meta's feature table, checked December 2026, is specific, so here it is in owner terms.</p>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Feature</th><th>In the WhatsApp Business app</th><th>Through the API and AI agent</th></tr>
 <tr><td>One-to-one chats, media, voice notes</td><td>Keep working, mirrored both ways</td><td>Supported; this is where the AI agent answers</td></tr>
 <tr><td>Contacts</td><td>No change</td><td>Synced, including new contacts</td></tr>
@@ -813,7 +813,7 @@ body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
 <tr><td>Catalogue, orders, status, channels</td><td>No change</td><td>Not supported on the API</td></tr>
 <tr><td>Greeting, away message, quick replies, labels</td><td>No change</td><td>Not controlled by the platform</td></tr>
 <tr><td>Linked devices</td><td>Up to four; all unlinked at setup, re-link after</td><td>Windows and Wear OS companions unsupported</td></tr>
-</table>
+</table></div>
 <p>Broadcast lists are the one real loss, so plan for it before you connect. If your weekly promotion goes to a hand-maintained list in the app, that habit ends. The replacement is better but different: an API template broadcast to opted-in contacts, with Meta's approval and opt-in rules, sent from ChatMakky with the same number. Our <a href="https://www.chatmakky.com/blog/whatsapp-business-api-cost-by-country/">WhatsApp Business API cost by country</a> guide prices those template messages market by market. The other limits are speed and the phone itself. Meta fixes coexistence throughput at 20 messages per second, which is far more than a normal inbox needs and only slows very large broadcasts. And the connection depends on the main phone: about 14 days of inactivity can disconnect the API side, as can changing your number, re-registering on a new device, or deleting the account. Open the app as part of your normal day and none of this bites.</p>
 <p>One more rule matters for the AI agent. The 24-hour reply window counts API traffic only. Inside 24 hours of the customer's last message, the agent can reply freely. After that, the API can only send an approved template until the customer writes again. Messages you send by hand from the app do not open or extend that API window. In practice this is simple: the agent answers fast while the window is open, and follow-ups after a quiet day go out as templates, which is how the official API is meant to be used anyway.</p>
 
