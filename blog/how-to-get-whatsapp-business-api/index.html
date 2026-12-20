@@ -328,7 +328,7 @@
 </script>
 <link rel="stylesheet" href="styles.css">
 </head><body id="top">
-<header data-section="header">
+<header data-section="header"><style id="cm-mobile-overflow-fix">html,body{overflow-x:hidden!important;max-width:100%!important}.post img{max-width:100%!important;height:auto}.post .table-scroll{overflow-x:auto!important;-webkit-overflow-scrolling:touch;max-width:100%!important}.post .table-scroll table{min-width:560px}.post p,.post li,.post h1,.post h2,.post h3,.post td,.post th{overflow-wrap:break-word}</style>
 <style id="cm-country-dd">
 header .nav-dd{position:relative;display:inline-flex}
 header .nav-dd-caret{font-size:.72em;margin-left:2px}
@@ -763,14 +763,14 @@ body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
 </ul>
 <h2>What are the three routes to the WhatsApp Business API?</h2>
 <p><b>Direct, provider or platform: the API is the same, the work and the bill are not.</b> Direct means your own developer creates a Meta app, registers the number, hosts a webhook, manages tokens and builds whatever inbox or automation sits on top. A provider sells you API access with its own fee model and support, and you still build or connect your own software. A platform gives you the connection plus the working tools, shared inbox, AI agent, broadcasts and booking, for a flat monthly plan. Most small businesses do not need raw API access. They need customers answered. That distinction decides the route.</p>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Route</th><th>Who does the technical work</th><th>What you pay besides Meta fees</th><th>Best for</th></tr>
 <tr><td>Direct Meta Cloud API</td><td>Your developer: app, token, webhook, hosting, inbox build</td><td>No platform fee, but developer time and hosting</td><td>Software teams building WhatsApp into their own product</td></tr>
 <tr><td>Provider: Twilio</td><td>You build on Twilio messaging API</td><td>$0.005 per message sent and received, $0.001 per failed message</td><td>Developers who want one API across channels</td></tr>
 <tr><td>Provider: Gupshup self-serve</td><td>You build on Gupshup API</td><td>$0.001 per message, plus 6 percent on marketing sent outside Marketing Messages Lite</td><td>High volume senders with their own software</td></tr>
 <tr><td>Provider: 360dialog</td><td>You connect your software to their API access</td><td>From 49 euros or $59 per number per month, plus Meta fees</td><td>Software companies and agencies reselling access</td></tr>
 <tr><td>Platform: ChatMakky</td><td>Connection guided in sign-up, tools ready to use</td><td>Flat $12 Basic, $24 Advanced or $68 Agency per month, own AI key</td><td>Businesses that want inbox, AI agent and broadcasts working now</td></tr>
-</table>
+</table></div>
 <p>Ask one question: do I have a developer, or customers waiting? Without code skills, direct and provider routes still leave you building an inbox, template manager and agent logic. With developers, a small per-message provider fee is rational. Prices checked December 2026 on official provider pages.</p>
 <h2>What do you need before you start?</h2>
 <p><b>Five things: a Meta business portfolio, an eligible phone number, a display name, a two-step PIN and a payment route.</b> None of them needs documents on day one. The portfolio is your business home inside Meta, holding the WhatsApp Business Account, numbers, templates and billing. The number must be owned by you, have a country and area code, and receive an SMS or voice call for the verification code. Short codes do not work.</p>
@@ -799,25 +799,25 @@ body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
 <p>Watch the number screen carefully. If your number lives in the Business app and Meta asks for an SMS code instead of showing a QR code, stop. Entering that code moves the number fully to the API and it stops working in the phone app. The QR route keeps both. The code route is for new numbers.</p>
 <h2>How much will it cost each month?</h2>
 <p><b>Your bill is Meta per-message fees plus your route fee, and Meta fees depend on who receives the message.</b> Since July 2025 Meta charges for each delivered message, not each 24-hour conversation. Marketing templates cost most. Utility templates such as order updates and reminders, authentication codes and service replies share a lower rate in most markets. Since 1 October 2026 service replies are charged again after the first 1,000 per number each month, and utility templates inside an open service window are charged too.</p>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Recipient market</th><th>Marketing per message</th><th>Utility, authentication, service per message</th></tr>
 <tr><td>United Kingdom</td><td>$0.0635</td><td>$0.0220</td></tr>
 <tr><td>United Arab Emirates</td><td>$0.0576</td><td>$0.0157</td></tr>
 <tr><td>India</td><td>$0.0118</td><td>$0.0014</td></tr>
 <tr><td>North America</td><td>Marketing templates not delivered to US numbers</td><td>$0.0034</td></tr>
-</table>
+</table></div>
 <p>Worked example, checked December 2026: 1,000 marketing messages delivered to UK numbers cost $63.50 in Meta fees alone. Through Twilio, add $5.00 for the 1,000 outbound messages, plus $0.005 for every reply that comes back. Through Gupshup self-serve, add $1.00 in message fees plus the 6 percent marketing markup of $3.81 if sent outside Marketing Messages Lite, so about $68.31 before replies. Through 360dialog Regular, add the $59 monthly number fee and their 7 percent Cloud API marketing surcharge, about $126.95 for that month, which only makes sense at higher volume or across client numbers. On ChatMakky, broadcasts sit on Advanced at $24, so the same send is $24 plus $63.50 Meta fees, $87.50, with inbox, agent and team included and no per-message platform fee. If you mainly reply to customers rather than broadcast, Basic at $12 covers the API, agent and inbox, and your first 1,000 service replies each month carry no Meta fee.</p>
 <p>Two honest warnings on cost. First, AI usage is separate on bring-your-own-key plans: your model provider bills you for the agent replies, typically a small amount per thousand chats with a small model. Second, anyone quoting free or unlimited WhatsApp marketing is either hiding Meta fees or using an unofficial route that risks your number. Meta fees apply with every legitimate provider, including us. Our <a href="https://www.chatmakky.com/blog/whatsapp-business-api-cost-by-country/">WhatsApp Business API cost by country guide</a> has the fuller rate table.</p>
 <h2>What are the messaging limits and quality rating?</h2>
 <p><b>You start at 250 new customers a day and earn your way up.</b> The messaging limit counts unique customers you message first, outside a 24-hour customer service window, in a rolling 24 hours. Replies inside an open window do not count against it. Since October 2025 one limit covers the whole business portfolio, so all your numbers share it. A quality drop no longer downgrades the limit, but quality still gates every step up, and each template carries its own green, yellow or red rating. A red template can be paused or disabled.</p>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Limit, unique customers per 24 hours</th><th>How you reach it</th></tr>
 <tr><td>250</td><td>Starting limit for every new business portfolio</td></tr>
 <tr><td>2,000</td><td>Verify your business, or send 2,000 delivered high-quality template messages in 30 days, then pass Meta quality review</td></tr>
 <tr><td>10,000</td><td>Automatic scaling: high quality and at least half your limit used in seven days</td></tr>
 <tr><td>100,000</td><td>Automatic scaling on the same terms</td></tr>
 <tr><td>Unlimited</td><td>Automatic scaling on the same terms</td></tr>
-</table>
+</table></div>
 <p>Plan campaigns around the ladder. Verify early, send useful templates to people who opted in, watch blocks and reports, and the limit climbs on its own. Our <a href="https://www.chatmakky.com/blog/whatsapp-broadcast-tool-cost/">broadcast tool cost guide</a> shows send costs at 1,000, 10,000 and 20,000 messages.</p>
 <h2>What are templates, opt-in and the 24-hour window?</h2>
 <p><b>Inside 24 hours of a customer message you can reply freely. Outside it, you need an approved template and their permission.</b> The customer service window opens when a customer messages you and runs 24 hours from their last message. Inside it, your team or AI agent can send normal free-form replies. Outside it, business-initiated messages must use a template Meta has approved, in the right category: marketing for offers, utility for updates about something the customer asked for, authentication for codes. Miscategorising an offer as utility to pay less is a fast route to template rejection and quality damage.</p>
