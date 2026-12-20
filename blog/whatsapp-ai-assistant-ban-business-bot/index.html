@@ -328,7 +328,7 @@
 </script>
 <link rel="stylesheet" href="styles.css">
 </head><body id="top">
-<header data-section="header">
+<header data-section="header"><style id="cm-mobile-overflow-fix">html,body{overflow-x:hidden!important;max-width:100%!important}.post img,article img,main img{max-width:100%!important;height:auto}.table-scroll{overflow-x:auto!important;-webkit-overflow-scrolling:touch;max-width:100%!important}.table-scroll table{min-width:560px}p,li,h1,h2,h3,td,th{overflow-wrap:break-word}</style>
 <style id="cm-country-dd">
 header .nav-dd{position:relative;display:inline-flex}
 header .nav-dd-caret{font-size:.72em;margin-left:2px}
@@ -768,7 +768,7 @@ body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
 <p>On Friday 18 December 2026, India electronics and IT minister Ashwini Vaishnaw said the government will call Meta to discuss why it came up with a restrictive policy, and asked his ministry to examine the matter and hold talks. The meeting was not yet scheduled, no formal investigation had been announced, and Meta had not replied to press queries that day. So the honest summary for an owner reading the news is this: rival general assistants are off WhatsApp in most of the world, back on in a few regulator-protected markets, and being argued about in India. Your customer service bot was never part of that argument. Our earlier guide, <a href="https://www.chatmakky.com/blog/did-whatsapp-ban-ai-chatbots/">Did WhatsApp ban AI chatbots?</a>, explains the original January rule. This post covers what changed after enforcement reached the personal agent products.</p>
 <h2>Is your business bot banned or allowed?</h2>
 <p><b>Allowed, if it serves your own customers about your own business on the official API.</b> That is not a loophole or a vendor interpretation. When Meta announced the terms change in October 2025, it confirmed to TechCrunch that the move does not affect businesses using AI to serve customers on WhatsApp. Its stated reason for the rule was that the WhatsApp Business API is designed for businesses providing customer support and sending relevant updates, not as a distribution platform for chatbot products. A bot doing exactly that intended job is on the right side of the line.</p>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Setup</th><th>Position under the rule</th><th>Why</th></tr>
 <tr><td>General assistant on a WhatsApp number, anyone can ask anything</td><td>Barred since 15 January 2026, except regulator markets</td><td>The AI is the product being offered</td></tr>
 <tr><td>Personal agent in the chat list doing open-ended tasks for its user</td><td>Removed 14 December 2026 in most markets</td><td>Same category, enforced in the second wave</td></tr>
@@ -778,7 +778,7 @@ body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
 <tr><td>Business using an outside AI platform or model to run its agent</td><td>Allowed</td><td>Terms let you retain an AI provider as solution provider</td></tr>
 <tr><td>Reselling open-ended AI chat access to other businesses on your number</td><td>Barred</td><td>You have become the assistant provider</td></tr>
 <tr><td>Training a general AI model on WhatsApp customer chats</td><td>Barred</td><td>Business data training is separately prohibited</td></tr>
-</table>
+</table></div>
 <p>Run your own setup down that table honestly. Most owners land in the middle rows and can stop worrying. The rows that should worry you are the first, second, seventh and eighth, and none of them describes a normal business answering its customers. If a vendor is telling you that all WhatsApp AI is about to be banned unless you buy today, that vendor is selling fear, not policy. Ask them to show you the clause. Section 4.7 is short, and its test is whether the AI technology is the primary functionality being made available, as Meta puts it, rather than incidental or ancillary to a real business service.</p>
 <img src="https://app.chatmakky.com/objects/generated-images/1060/1797678063696-ba1af67ecb0675e0.jpg" alt="Single phone on a cafe table showing a WhatsApp chat list with a faded AI Assistant chat above bright UK business conversations and the WhatsApp logo" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;border:1px solid var(--line);margin:18px 0 10px;display:block">
 <h2>What counts as business use, and where is the grey area?</h2>
@@ -787,7 +787,7 @@ body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
 <p>Two related rules deserve the same calm attention. First, automation on WhatsApp has always required an escalation path to a person. Customers must be able to reach a human, and your team should be able to take over any chat the agent is handling. Second, the data rule: WhatsApp business conversation data must not be used to build, train or improve general AI models, in anonymous or aggregate form either. Fine-tuning a model exclusively for your own business is the stated exception. When you choose a platform, ask plainly whether your customer chats train anyone model. The answer should be a clean no.</p>
 <h2>Why do Europe, Brazil, Turkiye and the UK differ?</h2>
 <p><b>Because competition regulators ordered Meta to keep rival assistants available while they investigate.</b> Italy competition authority moved first, ordering Meta in December 2025 to suspend the new terms there. The European Commission opened its case the same month and in June 2026 imposed an interim measure requiring Meta to restore access for general-purpose AI providers in the European Economic Area on the pre-ban terms while the investigation runs. Brazil competition authority suspended the terms, upheld that order in March 2026, and later upheld a fine over fees Meta introduced for those providers. Turkiye also forced an exception. Meta has said it intends to appeal the European measure.</p>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Date</th><th>Event</th><th>What it changed</th></tr>
 <tr><td>October 2025</td><td>Meta adds AI Providers section 4.7 to WhatsApp Business Platform terms</td><td>New general assistants barred at once</td></tr>
 <tr><td>December 2025</td><td>Italy orders suspension; European Commission opens case</td><td>First regulator exceptions</td></tr>
@@ -796,7 +796,7 @@ body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
 <tr><td>14 December 2026</td><td>Personal agents removed in most markets; UK CMA orders access kept</td><td>Second enforcement wave, UK exception added</td></tr>
 <tr><td>16 December 2026</td><td>Meta launches Muse in India</td><td>Meta own agent inside WhatsApp, not via Business API</td></tr>
 <tr><td>18 December 2026</td><td>India says it will call Meta in over restrictive policy</td><td>Talks announced, no order yet</td></tr>
-</table>
+</table></div>
 <p>Notice what none of those rows touches: a business answering its own customers. That was allowed in October 2025, allowed in January 2026, allowed during the December enforcement wave, and allowed in every exception market too. The regulatory fight is about whether big AI companies can distribute assistants through WhatsApp and whether Meta can favour its own. It is an important competition question. It is just not a question about your shop, clinic, agency or restaurant bot, and anyone who merges the two is either confused or selling something.</p>
 <h2>How do you stay clearly on the allowed side?</h2>
 <p><b>Five habits keep a business agent clearly allowed: scope it, run it officially, keep humans reachable, respect message rules and protect chat data.</b> None of them is exotic. Together they describe exactly the setup Meta says the Business Platform exists for, and they also happen to be the setup that converts best, because customers get fast answers about the thing they actually contacted you for.</p>
