@@ -751,7 +751,7 @@ body.theme-light #email-marketing .em-chip .em-txt strong,body.theme-light #emai
 </script>
 <link rel="stylesheet" href="styles.css">
 </head><body id="top">
-<header data-section="header">
+<header data-section="header"><style id="cm-mobile-overflow-fix">html,body{overflow-x:hidden!important;max-width:100%!important}.post img,article img,main img{max-width:100%!important;height:auto}.table-scroll{overflow-x:auto!important;-webkit-overflow-scrolling:touch;max-width:100%!important}.table-scroll table{min-width:560px}p,li,h1,h2,h3,td,th{overflow-wrap:break-word}</style>
 <style id="cm-country-dd">
 header .nav-dd{position:relative;display:inline-flex}
 header .nav-dd-caret{font-size:.72em;margin-left:2px}
@@ -1180,7 +1180,7 @@ html,body{overflow-x:clip;}
 <p><b>A chatbot replies. An AI agent acts.</b> A chatbot follows rules or answers from your documents. An agent connects to your tools, takes steps on its own, remembers the conversation, and only brings in a human when it should. If it cannot do a task, it is a chatbot, whatever the sales page calls it.</p>
 
 <h2>At a glance</h2>
-<table>
+<div class="table-scroll"><table>
 <tr><th></th><th>Chatbot</th><th>AI agent</th></tr>
 <tr><td>Main job</td><td>Answer questions</td><td>Complete tasks and answer questions</td></tr>
 <tr><td>How it decides</td><td>Rules, menus, or your FAQ documents</td><td>Understands the goal and plans the steps</td></tr>
@@ -1189,7 +1189,7 @@ html,body{overflow-x:clip;}
 <tr><td>Booking an appointment</td><td>Sends a link and hopes</td><td>Checks free slots, books it, sends the confirmation</td></tr>
 <tr><td>When it is stuck</td><td>Repeats itself or goes silent</td><td>Hands over to your team with the full history</td></tr>
 <tr><td>Typical cost</td><td>Lower, simple plans</td><td>Higher, because it replaces manual work</td></tr>
-</table>
+</table></div>
 
 <h2>What a chatbot actually is</h2>
 <p>The first chatbots were menus: press 1 for prices, press 2 for timings. Modern ones are smarter. They read your documents and answer in natural language, so a customer can ask "do you open on Friday?" and get a proper reply. That is genuinely useful, and for a business that only needs answers, it may be enough.</p>
@@ -1352,4 +1352,3 @@ document.addEventListener('click',function(e){var t=(e.target&&e.target.closest)
 </script>
 </body>
 </html>
-```
