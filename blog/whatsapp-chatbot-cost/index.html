@@ -751,7 +751,7 @@ body.theme-light #email-marketing .em-chip .em-txt strong,body.theme-light #emai
 </script>
 <link rel="stylesheet" href="styles.css">
 </head><body id="top">
-<header data-section="header">
+<header data-section="header"><style id="cm-mobile-overflow-fix">html,body{overflow-x:hidden!important;max-width:100%!important}.post img,article img,main img{max-width:100%!important;height:auto}.table-scroll{overflow-x:auto!important;-webkit-overflow-scrolling:touch;max-width:100%!important}.table-scroll table{min-width:560px}p,li,h1,h2,h3,td,th{overflow-wrap:break-word}</style>
 <style id="cm-country-dd">
 header .nav-dd{position:relative;display:inline-flex}
 header .nav-dd-caret{font-size:.72em;margin-left:2px}
@@ -1180,12 +1180,12 @@ html,body{overflow-x:clip;}
 <p>For a small business doing its own setup, expect <b>$15 to $100 a month</b> all-in at low message volumes. A done-for-you build typically runs <b>$300 to $2,000 setup</b> plus a monthly fee. A custom agency build can reach <b>$2,000 to $10,000+</b>. Your Meta message fees are usually the smallest part: at 2,000 customer chats a month, many businesses pay under $30 to Meta. The platform and the labour are where the money goes.</p>
 
 <h2>The three cost layers</h2>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Layer</th><th>What it is</th><th>Typical range</th></tr>
 <tr><td>1. Platform</td><td>The software that runs your bot or AI agent: inbox, automation, AI replies</td><td>$0 free tiers to $300+/mo; most small businesses $12 to $100/mo</td></tr>
 <tr><td>2. Meta fees</td><td>WhatsApp charges per delivered template message, by category and country</td><td>Often $5 to $50/mo at small volumes; service replies inside the 24-hour window are largely free</td></tr>
 <tr><td>3. Setup</td><td>Connecting the number, building flows, training the AI on your business</td><td>$0 do-it-yourself; $300 to $2,000 done for you; $2,000+ custom development</td></tr>
-</table>
+</table></div>
 
 <h2>Layer 2 explained: what Meta actually charges</h2>
 <p>Since 1 July 2025, WhatsApp pricing is per message, not per conversation. You pay when a template message you send is delivered. The rate depends on the category: <b>marketing</b> messages (offers, promotions) cost the most, <b>utility</b> messages (booking confirmations, delivery updates) cost much less, and <b>authentication</b> messages (login codes) sit in between. Rates differ by the customer's country. Two things soften the bill: replies inside the free 24-hour customer service window are not charged like templates, and every number gets <b>1,000 free service messages a month</b>.</p>
@@ -1193,12 +1193,12 @@ html,body{overflow-x:clip;}
 <img src="https://app.chatmakky.com/objects/generated-images/1060/1796029391476-9150ce9768f1349e.jpg" alt="A calculator and phone showing per-message chatbot costs" style="width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px;border:1px solid var(--line);margin:18px 0 10px;display:block">
 
 <h2>Worked totals: 500, 2,000 and 10,000 chats a month</h2>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Your size</th><th>Platform</th><th>Meta fees (estimate)</th><th>Real monthly total</th></tr>
 <tr><td>500 chats/mo, replies and reminders</td><td>$12 to $25</td><td>$0 to $10</td><td><b>$12 to $35</b></td></tr>
 <tr><td>2,000 chats/mo, bookings and follow-ups</td><td>$24 to $60</td><td>$10 to $30</td><td><b>$35 to $90</b></td></tr>
 <tr><td>10,000 chats/mo, campaigns and broadcasts</td><td>$68 to $300</td><td>$80 to $250</td><td><b>$150 to $550</b></td></tr>
-</table>
+</table></div>
 <p>These are planning estimates for a self-serve setup, checked November 2026. Broadcast-heavy businesses land at the top of the range because marketing messages carry the highest Meta rate. Done-for-you services replace your setup time with a setup fee and a higher monthly, which can still be cheaper than your own hours.</p>
 
 <h2>What pushes the price up</h2>
@@ -1342,4 +1342,3 @@ document.addEventListener('click',function(e){var t=(e.target&&e.target.closest)
 </script>
 </body>
 </html>
-```
