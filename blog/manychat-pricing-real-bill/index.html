@@ -752,7 +752,7 @@ body.theme-light #email-marketing .em-chip .em-txt strong,body.theme-light #emai
 </script>
 <link rel="stylesheet" href="styles.css">
 </head><body id="top">
-<header data-section="header">
+<header data-section="header"><style id="cm-mobile-overflow-fix">html,body{overflow-x:hidden!important;max-width:100%!important}.post img,article img,main img{max-width:100%!important;height:auto}.table-scroll{overflow-x:auto!important;-webkit-overflow-scrolling:touch;max-width:100%!important}.table-scroll table{min-width:560px}p,li,h1,h2,h3,td,th{overflow-wrap:break-word}</style>
 <style id="cm-country-dd">
 header .nav-dd{position:relative;display:inline-flex}
 header .nav-dd-caret{font-size:.72em;margin-left:2px}
@@ -1195,14 +1195,14 @@ html,body{overflow-x:clip;}
 
 <h2>How does ManyChat pricing actually work?</h2>
 <p><b>ManyChat pricing works on active contacts, with a plan allowance, automatic overage above it, paid inbox seats, and WhatsApp message fees billed separately.</b> ManyChat's pricing page, checked December 2026, lists five plans. The new pricing model applies by default to accounts created on or after 2 March 2026, and older accounts can still be on the previous model, so check which one your account shows before you budget.</p>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Plan</th><th>Monthly billing</th><th>Annual billing, per month</th><th>Active contacts included</th><th>Overage per extra contact</th><th>Users and inbox seats</th></tr>
 <tr><td>Free</td><td>$0</td><td>$0</td><td>25</td><td>Not available</td><td>1 user, 1 seat, 2 channels, no WhatsApp, no AI</td></tr>
 <tr><td>Essential</td><td>$17</td><td>$14</td><td>250</td><td>$0.10 monthly, $0.082 annual</td><td>2 users, 1 seat, 2 channels, no WhatsApp, no AI</td></tr>
 <tr><td>Pro</td><td>$39</td><td>$29</td><td>2,500</td><td>$0.05 monthly, $0.038 annual</td><td>3 users, 2 seats, 3 channels including WhatsApp, AI included</td></tr>
 <tr><td>Business</td><td>$99</td><td>$69</td><td>7,500</td><td>$0.025 monthly, $0.018 annual</td><td>5 users, 3 seats, unlimited channels, AI included</td></tr>
 <tr><td>Advanced</td><td>$199</td><td>$139</td><td>25,000</td><td>$0.004 monthly, $0.0028 annual</td><td>10 users, 5 seats, unlimited channels, AI included</td></tr>
-</table>
+</table></div>
 <p>Three details in that table decide real bills. First, the channel and AI gate: a business that wants WhatsApp or AI replies starts on Pro at $39 a month even with 300 contacts, because Free and Essential cannot connect WhatsApp. Second, the seat meter: plans include 1 to 5 inbox seats, and each extra seat is $25 a month, so a team that answers messages together pays for every chair. Third, annual billing cuts the plan price by up to 30 percent and lowers the overage rate, but contacts are still counted monthly and overage is still billed monthly. Annual billing is a discount, not a cap.</p>
 <p>The fair points first. ManyChat's Instagram automation is deep and mature: comment triggers, story replies, lead capture and DM flows are its home ground, and the free plan is a genuine way to test it. AI is included from Pro up, so there is no separate AI usage bill. If your customers live on Instagram and your contact count is stable, the meter is predictable enough. The trouble starts when the count moves, which is the next section.</p>
 
@@ -1214,23 +1214,23 @@ html,body{overflow-x:clip;}
 
 <h2>What is the total ManyChat bill at 5,000, 10,000 and 25,000 contacts?</h2>
 <p><b>The total ManyChat bill for a WhatsApp business in our worked example is $124 a month plus AED 903.15 of Meta fees at 5,000 contacts in the UAE, rising to $274 plus AED 4,746.15 at 25,000 contacts.</b> Here is the example, stated plainly so you can rerun it with your own numbers. Each month the business sends one marketing template to half its active contacts, one utility message such as an order or booking update to half, and replies once to every contact inside the service window. The first 1,000 service messages per WhatsApp number each month are free, and the rest are charged. Meta's rates, checked December 2026: UAE marketing AED 0.2115 and utility or service AED 0.0576 per delivered message; UK marketing £0.0458 and utility or service £0.0159; US utility or service $0.0034, and marketing templates are not delivered to US numbers. Team sizes grow with the list: 4 people at 5,000 contacts, 5 at 10,000, 8 at 25,000. Platform prices below are monthly billing, with annual billing in brackets.</p>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Active contacts</th><th>Cheapest ManyChat plan</th><th>Plan plus overage</th><th>Extra inbox seats</th><th>Platform total</th><th>Meta WhatsApp fees, UAE</th><th>Meta fees, UK</th><th>Meta fees, US</th></tr>
 <tr><td>5,000</td><td>Business</td><td>$99 ($69 annual)</td><td>1 seat, $25</td><td>$124 ($94 annual)</td><td>AED 903.15</td><td>£217.85</td><td>$22.10</td></tr>
 <tr><td>10,000</td><td>Business plus overage</td><td>$161.50 ($114 annual)</td><td>2 seats, $50</td><td>$211.50 ($164 annual)</td><td>AED 1,863.90</td><td>£451.60</td><td>$47.60</td></tr>
 <tr><td>25,000</td><td>Advanced</td><td>$199 ($139 annual)</td><td>3 seats, $75</td><td>$274 ($214 annual)</td><td>AED 4,746.15</td><td>£1,152.85</td><td>$124.10</td></tr>
-</table>
+</table></div>
 <p>Read the UAE column slowly, because it surprises people. At 5,000 contacts the Meta fees in this example, AED 903.15, are the bigger half of the real bill, and the ManyChat plan is the smaller half. That is not ManyChat overcharging. Meta charges every provider the same per-message rates, and any tool that quotes you a WhatsApp price without the message fees is quoting you half a bill. Our <a href="https://www.chatmakky.com/blog/whatsapp-business-api-cost-by-country/">WhatsApp Business API cost by country</a> guide shows the same rates for a salon, a clinic and a store. The US column is small for the opposite reason: US service and utility rates are low, and marketing templates cannot be sent to US numbers at all, so a US business leans on replies and utility messages.</p>
 <p>The Instagram-only version of the same business pays no Meta per-message fee, because Meta does not charge per Instagram DM. The bill is then just the platform column: $124, $211.50 or $274 a month at the three sizes on monthly billing. That is where ManyChat's contact meter stands alone, and where a flat price is easiest to compare. Our <a href="https://www.chatmakky.com/blog/instagram-dm-automation-cost/">Instagram DM automation cost</a> guide prices that side across tools at 500, 2,500 and 10,000 people.</p>
 
 <h2>How does the ManyChat total bill compare with ChatMakky?</h2>
 <p><b>At the same sizes, ChatMakky's platform bill stays at $12 to $24 a month while ManyChat's climbs from $124 to $274, and both pay the same Meta WhatsApp fees on top.</b> ChatMakky Basic is $12 a month with 1 AI agent, 4 team members and unlimited contacts. Advanced is $24 a month with 3 agents, 10 team members and the MCP server. Agency is $68 a month with 10 agents and 20 team members. The Official WhatsApp API is included in every plan, and one agent answers on WhatsApp, Facebook, Instagram, Telegram, TikTok and website chat, with broadcasts, booking, a shop and a CRM in the same account.</p>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Active contacts and team</th><th>ManyChat platform total, monthly billing</th><th>ChatMakky platform total</th><th>Meta WhatsApp fees</th><th>AI payment</th></tr>
 <tr><td>5,000 contacts, 4 people</td><td>$124</td><td>$12 Basic</td><td>Same on both: AED 903.15 UAE, £217.85 UK, $22.10 US in our example</td><td>ManyChat AI included from Pro; ChatMakky bring your own AI key</td></tr>
 <tr><td>10,000 contacts, 5 people</td><td>$211.50</td><td>$24 Advanced</td><td>Same on both: AED 1,863.90 UAE, £451.60 UK, $47.60 US</td><td>Same difference as above</td></tr>
 <tr><td>25,000 contacts, 8 people</td><td>$274</td><td>$24 Advanced</td><td>Same on both: AED 4,746.15 UAE, £1,152.85 UK, $124.10 US</td><td>Same difference as above</td></tr>
-</table>
+</table></div>
 <p>The honest concessions, because a comparison that hides them helps nobody. ManyChat includes its AI from Pro up, so its platform price is the whole software bill apart from seats and message fees. ChatMakky plans are bring-your-own-key plans: you connect an AI key from a provider such as OpenAI, Claude, Gemini or DeepSeek and pay that provider for the replies your agent writes. For most small businesses that usage bill is small next to a $100 platform gap, but it is a second bill and it grows with conversation volume, so count it. ManyChat also has the deeper Instagram tooling and a genuine free plan, and if Instagram comment-to-DM flows are your whole business and your contact count never moves, ManyChat can be the right tool. ChatMakky suits the owner whose list is growing, whose customers write on several channels, and who wants next month's platform bill to be the same as this month's. The full head-to-head is on our <a href="https://www.chatmakky.com/manychat-alternative/">ManyChat alternative</a> page, and the same flat shape against a WhatsApp-first tool is priced in our <a href="https://www.chatmakky.com/blog/wati-alternatives/">Wati alternatives</a> guide.</p>
 <p>Want to see the flat-price version on your own accounts first? <a href="https://app.chatmakky.com/book/chatmakky-talk">Book a free live demo</a> and we will show you the AI agent answering on WhatsApp, Instagram and your website before you pay anything. If you would rather have the whole system set up for you, see <a href="https://www.chatmakky.com/full-service/">ChatMakky Full Service</a>.</p>
 <h2>What counts as an active contact in ManyChat pricing?</h2>
