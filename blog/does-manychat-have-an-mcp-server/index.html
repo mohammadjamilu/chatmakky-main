@@ -751,7 +751,7 @@ body.theme-light #email-marketing .em-chip .em-txt strong,body.theme-light #emai
 </script>
 <link rel="stylesheet" href="styles.css">
 </head><body id="top">
-<header data-section="header">
+<header data-section="header"><style id="cm-mobile-overflow-fix">html,body{overflow-x:hidden!important;max-width:100%!important}.post img,article img,main img{max-width:100%!important;height:auto}.table-scroll{overflow-x:auto!important;-webkit-overflow-scrolling:touch;max-width:100%!important}.table-scroll table{min-width:560px}p,li,h1,h2,h3,td,th{overflow-wrap:break-word}</style>
 <style id="cm-country-dd">
 header .nav-dd{position:relative;display:inline-flex}
 header .nav-dd-caret{font-size:.72em;margin-left:2px}
@@ -1180,13 +1180,13 @@ html,body{overflow-x:clip;}
 <p>MCP (Model Context Protocol) is the standard plug that lets an AI assistant work inside a platform: check your bookings, send a broadcast, reply to a customer, tidy your contacts, all from a plain instruction like "send this week's offer to my WhatsApp list". You approve each step, the assistant does the typing. Our guide on <a href="https://www.chatmakky.com/blog/connect-chatgpt-claude-to-whatsapp/">how to connect ChatGPT and Claude to WhatsApp</a> shows the full flow on a platform that has one.</p>
 
 <h2>What ManyChat offers instead</h2>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Option</th><th>What it really is</th><th>Can your AI assistant run your account?</th></tr>
 <tr><td>ManyChat API</td><td>A developer API for sending messages and managing subscribers, built for programmers</td><td>Only if someone builds and hosts a custom bridge for you</td></tr>
 <tr><td>Zapier / Make integrations</td><td>Fixed automations between apps: when X happens, do Y</td><td>No. These are recipes, not an assistant you can ask</td></tr>
 <tr><td>Unofficial "ManyChat MCP" wrappers</td><td>Third-party projects of varying quality that wrap the API</td><td>Sometimes, with setup work and no official support</td></tr>
 <tr><td>Official MCP server</td><td>Does not exist for ManyChat (checked December 2026)</td><td>No</td></tr>
-</table>
+</table></div>
 <p>None of this makes ManyChat a bad product. It is a strong flow builder for Instagram and Messenger. It simply has not shipped MCP, and ManyChat's own site and help centre publish nothing about one. If a page claims an "official ManyChat MCP", treat it with care.</p>
 <img src="https://app.chatmakky.com/objects/generated-images/1060/1796276210412-ef027d912264796f.jpg" alt="A closed door beside an open door with a glowing connection" style="width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px;border:1px solid var(--line);margin:18px 0 10px;display:block">
 
@@ -1194,12 +1194,12 @@ html,body{overflow-x:clip;}
 <p>A wrapper needs deep access to your account to work. With an unknown third-party project, you are trusting your customer list and your sending ability to code nobody accountable maintains. If it breaks before a campaign, there is no support line. And if any tool asks you to connect WhatsApp in a way that bypasses the official API, your number carries the ban risk, not the tool. We explained that risk in <a href="https://www.chatmakky.com/blog/whatsapp-number-banned-chatbot/">will my WhatsApp number get banned using a chatbot?</a></p>
 
 <h2>Platforms that do have a real MCP server</h2>
-<table>
+<div class="table-scroll"><table>
 <tr><th>Platform</th><th>MCP access</th><th>Channels the assistant can run</th></tr>
 <tr><td>ChatMakky</td><td>Included from the Advanced plan, $24/month, 100 tools</td><td>WhatsApp, Instagram, Facebook, Telegram, TikTok and your website</td></tr>
 <tr><td>Wati</td><td>On the Growth plan, about €59/month</td><td>WhatsApp</td></tr>
 <tr><td>respond.io</td><td>On higher tiers, no free plan</td><td>WhatsApp and other channels, aimed at larger teams</td></tr>
-</table>
+</table></div>
 <p>The wider comparison, including the small personal-number tools and why we do not recommend them for a business number, is in <a href="https://www.chatmakky.com/blog/best-whatsapp-mcp-servers/">best WhatsApp MCP servers for businesses</a>.</p>
 
 <h2>So what should a ManyChat user do?</h2>
