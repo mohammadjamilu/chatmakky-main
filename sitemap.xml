@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/blog/</loc>
+    <lastmod>2026-12-24T08:53:57.658Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/blog/instagram-ai-agent-in-dms/</loc>
     <lastmod>2026-12-24T08:53:38.530Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -8,11 +13,6 @@
   <url>
     <loc>https://www.chatmakky.com/pricing/</loc>
     <lastmod>2026-12-23T10:29:38.419Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/blog/</loc>
-    <lastmod>2026-12-22T16:57:50.599Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
