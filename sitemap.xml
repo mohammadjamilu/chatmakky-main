@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.chatmakky.com/contact/</loc>
+    <lastmod>2026-12-29T16:32:16.570Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.chatmakky.com/whatsapp-chatbot-for-clinics/</loc>
     <lastmod>2026-12-29T16:31:55.021Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -498,11 +503,6 @@
   <url>
     <loc>https://www.chatmakky.com/chatmakky-vs-manychat/</loc>
     <lastmod>2026-12-19T10:47:17.803Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.chatmakky.com/contact/</loc>
-    <lastmod>2026-12-18T11:49:17.828Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
